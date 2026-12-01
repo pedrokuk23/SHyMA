@@ -1291,3 +1291,5 @@ done 1630 s
 real	27m10.077s
 user	52m50.962s
 sys	0m0.645s
+--- window-law run on a two-core Linux machine: 2026-12-01T19:39:38Z ---
+python3 scripts/run_window_law.py (196 nominal flights, MC_PROCS=2)

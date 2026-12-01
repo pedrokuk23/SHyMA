@@ -1149,6 +1149,61 @@ def main():
             K[Q + "RM"] = "%.0f" % mo["range_mean"]
             K[Q + "R3"] = "%.0f" % mo["ellipse"]["r3sig_gauss_km"]
 
+    # validation domain: range of the nominal dwell of A and D over all model alternatives (as printed)
+    for c in "AD":
+        vals = []
+        for k in ("AS_%s_LO", "AS_%s_HI", "AE_CDR_%s_LO", "AE_CDR_%s_HI", "TS_%s_LO", "TS_%s_HI", "TP_%sRNG"):
+            vals += re.findall(r"[0-9]+\.[0-9]+", K.get(k % c, ""))
+        K["VD_%s_LO" % c] = min(vals, key=float)
+        K["VD_%s_HI" % c] = max(vals, key=float)
+    # closed-form law of the window dwell and velocity chart (scripts/run_window_law.py)
+    wl_path = os.path.join(ROOT, "results", "window_law.json")
+    if os.path.exists(wl_path):
+        wl = json.load(open(wl_path))
+        rows = wl["rows"]
+        near = [x for x in rows if x["qmid"] and 20.0 <= x["qmid"]["alt_km"] <= 38.0]
+        K["WL_NRUN"] = "%d" % wl["n_runs"]
+        K["WL_NMASS"] = "%d" % len(set(x["payload"] for x in rows))
+        K["WL_THR_N"] = "%d" % wl["threshold_q_bound"]["n"]
+        K["WL_THR_RMS"] = f(100 * wl["threshold_q_bound"]["rms"], 1)
+        K["WL_OBJ_N"] = "%d" % wl["objective_q_bound"]["n"]
+        K["WL_OBJ_RMS"] = f(100 * wl["objective_q_bound"]["rms"], 1)
+        K["WL_HA"] = f(wl["H_over_a_median_s"], 1)
+        K["WL_HA_LO"] = f(wl["H_over_a_range_s"][0], 1)
+        K["WL_HA_HI"] = f(wl["H_over_a_range_s"][1], 1)
+        ha = wl["H_over_a_median_s"]
+        K["WL_MZ_OBJ"] = f(ha * math.log(90.0 / 40.0) / 3.0, 1)
+        K["WL_MZ_THR"] = f(ha * math.log(90.0 / 20.0) / 3.0, 1)
+        K["WL_MZ_Q30"] = f(ha * math.log(90.0 / 30.0) / 3.0, 1)
+        K["WL_MX_OBJ"] = f(math.sqrt(6.75 ** 2 - (ha * math.log(90.0 / 40.0) / 3.0) ** 2), 1)
+        for c in "ABCD":
+            mz = sorted(abs(x["qmid"]["hdot"]) / x["qmid"]["a"] for x in near if x["concept"] == c)
+            K["WL_MZ_%s_LO" % c], K["WL_MZ_%s_HI" % c] = f(mz[0], 1), f(mz[-1], 1)
+            st = sorted(abs(x["qmid"]["speed_term"] / x["qmid"]["density_term"]) for x in near if x["concept"] == c)
+            K["WL_ST_%s" % c] = "%.0f" % (100 * st[len(st) // 2])
+            K["WL_ST_%s_MAX" % c] = "%.0f" % (100 * st[-1])
+        K["WL_ST_BC_MAX"] = "%.0f" % (100 * max(abs(x["qmid"]["speed_term"] / x["qmid"]["density_term"])
+                                                for x in near if x["concept"] in "BC"))
+        cl = wl["chart_classifier"]
+        for n, kk in (("threshold", "THR"), ("objective", "OBJ"), ("objective_q30", "Q30")):
+            K["WL_CL_%s_OK" % kk] = "%d" % cl[n]["correct"]
+            K["WL_CL_%s_N" % kk] = "%d" % cl[n]["n"]
+            K["WL_MET_%s" % kk] = "%d" % cl[n]["met"]
+        K["WL_MET_Q30_BC"] = "%d" % sum(x["objective_q30"]["met"] for x in rows if x["concept"] in "BC")
+        K["WL_MET_OBJ_BC"] = "%d" % sum(x["objective"]["met"] for x in rows if x["concept"] in "BC")
+        K["WL_NB"] = "%d" % sum(1 for x in rows if x["concept"] in "BC")
+        K["WL_BC_ELMAX"] = "%g" % max(x["el"] for x in rows if x["concept"] in "BC" and x["objective"]["met"])
+    # campaign: flights needed for a 95% probability of at least one valid test (independent flights)
+    def n95(p):
+        return 1 if p >= 0.95 - 1e-12 else math.ceil(math.log(0.05) / math.log(1.0 - p))
+    for c in "ABCD":
+        K["CP_N_" + c] = "%d" % n95(ww[c]["p_use"])
+        K["CP_P2_" + c] = f(1.0 - (1.0 - ww[c]["p_use"]) ** 2, 3)
+    if os.path.exists(lm_path):
+        pdo = lm["missions"]["D"]["montecarlo"]["p_objective_use_cla"]
+        K["CP_N_DOBJ"] = "%d" % n95(pdo)
+        K["CP_P2_DOBJ"] = f(1.0 - (1.0 - pdo) ** 2, 2)
+        K["CP_P3_DOBJ"] = f(1.0 - (1.0 - pdo) ** 3, 2)
     K = {k: (v + "{}" if isinstance(v, str) and v.endswith("\\textdegree") else v) for k, v in K.items()}
     left = []
     for pdir in ("paper_acta",):          # Acta Astronautica version (the earlier IEEE Access version in paper/ is frozen)

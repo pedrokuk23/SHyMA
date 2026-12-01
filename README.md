@@ -40,11 +40,11 @@ Each case file in `cases/` holds the inputs of one run and the values it must re
 
 | Case | Article | Time |
 |---|---|---|
-| `nominal_A` … `nominal_D` | Table 4 (nominal concepts) | 5–15 s each |
-| `montecarlo_X_first20` | Table 6: the first 20 runs of the paper set are reproduced to 1e-9 s | about 15–30 s each |
-| `montecarlo_X_full` | Table 6, full 1000-run set (slow) | 20–60 min each |
-| `optimizer_A` … `optimizer_D` | Table 5 (inverse design, slow) | 0.5–3 min each |
-| `vsb30_validation` | Fig. 2, Table S19 | about 15 s |
+| `nominal_A` … `nominal_D` | Table 3 (nominal concepts) | 5–15 s each |
+| `montecarlo_X_first20` | Table 5: the first 20 runs of the paper set are reproduced to 1e-9 s | about 15–30 s each |
+| `montecarlo_X_full` | Table 5, full 1000-run set (slow) | 20–60 min each |
+| `optimizer_A` … `optimizer_D` | Table S22 (inverse design, slow) | 0.5–3 min each |
+| `vsb30_validation` | Fig. S10, Table S19 | about 15 s |
 | `nesc_checkcases` | Table S2, Fig. S1 | about 5 s |
 | `formula_checks` | Equations of Secs. 3–4 and Supplementary S1 against independent references | under 1 s |
 
@@ -56,44 +56,45 @@ The same JSON files can be loaded in the workbench ("or a case file").
 ./run_all.sh        # recomputes results/*.json, figures/*.pdf and results/manuscript_values.json
 ```
 
-The result files of this release were computed with `run_all.sh` on an eight-core Linux machine (`MC_PROCS=8`); the full chain takes about 1 h 45 min there and about 8 h on two cores (the Monte Carlo, selection and mass-ceiling scripts dominate; `MC_PROCS` sets the number of worker processes). The run was resumed once, from `scripts/run_robust_selection.py`, and `scripts/run_light_mission.py`, added in version 2.5.2, was run on a second Linux machine with two cores; both events are marked in `results/chain_run.log`, and the environment is recorded in `results/environment_run.txt`. The random seeds are fixed, so the result files are reproduced to round-off; the timing fields (`cpu_s`, `wall_s`) differ between runs.
+The result files of this release were computed with `run_all.sh` on an eight-core Linux machine (`MC_PROCS=8`); the full chain takes about 1 h 45 min there and about 8 h on two cores (the Monte Carlo, selection and mass-ceiling scripts dominate; `MC_PROCS` sets the number of worker processes). The run was resumed once, from `scripts/run_robust_selection.py`, and `scripts/run_light_mission.py` and `scripts/run_window_law.py`, added in versions 2.5.2 and 2.6, were run on a second Linux machine with two cores; both events are marked in `results/chain_run.log`, and the environment is recorded in `results/environment_run.txt`. The random seeds are fixed, so the result files are reproduced to round-off; the timing fields (`cpu_s`, `wall_s`) differ between runs.
 
 ## Where each result of the article comes from
 
 | Article | Script | Result file |
 |---|---|---|
 | Fig. 1, Table 1 | diagram and literature review, no script | — |
-| Table 2 (dispersions) | `shyma/dispersion.py` (`SIG`) | — |
-| Table 3 (acceptance criteria), Table S1 (V&V coverage) | synthesis of the rows below | several, below |
-| Sec. 5, Table S3 (code verification, JSBSim ballistic and powered) | `scripts/run_verification.py`, `scripts/run_weathercock_check.py`, `jsbsim_ref/run_jsbsim_ref.py`, `jsbsim_ref/run_jsbsim_thrust.py` | `results/verification.json`, `results/weathercock_check.json`, `results/jsbsim_verification.json`, `results/jsbsim_thrust.json` |
+| Table S21 (dispersions) | `shyma/dispersion.py` (`SIG`) | — |
+| Table 2 (acceptance criteria), Table S1 (V&V coverage) | synthesis of the rows below | several, below |
+| Sec. 5.1, Table S3 (code verification, JSBSim ballistic and powered) | `scripts/run_verification.py`, `scripts/run_weathercock_check.py`, `jsbsim_ref/run_jsbsim_ref.py`, `jsbsim_ref/run_jsbsim_thrust.py` | `results/verification.json`, `results/weathercock_check.json`, `results/jsbsim_verification.json`, `results/jsbsim_thrust.json` |
 | Table S2, Fig. S1 (NESC) | `scripts/run_nesc_checkcases.py` | `results/nesc_checkcases.json` |
-| Sec. 5, Fig. 2, Table S19 (VSB-30, residual tests, model-error bound) | `scripts/run_vsb30_validation.py`, `scripts/run_validation_stats.py` | `results/vsb30_validation.json`, `results/vsb30_zstats.json` |
-| Sec. 5, Table S14 (launch-site atmosphere of the VSB-30 flights) | `scripts/run_site_bias.py` | `results/site_bias.json` |
-| Sec. 5, Table S18 (ten-flight calibration) | `scripts/run_multiflight_calibration.py` | `results/multiflight_calibration.json` |
-| Sec. 5, Fig. S2 (k_w calibration) | `scripts/run_wind_calibration.py` | `results/wind_calibration.json` |
-| Sec. 5, Fig. S7, Table S4 (HyShot 2) | `scripts/run_hyshot_validation.py` | `results/hyshot_validation.json` |
-| Sec. 5, Table S20 (validation domain) | `scripts/run_validation_domain.py` | `results/validation_domain.json` |
-| Sec. 5, Tables S5–S6 (thrust shape, aerodynamic representation) | `scripts/run_thrust_shape.py`, `scripts/run_aero_sensitivity.py` | `results/thrust_shape.json`, `results/aero_sensitivity.json` |
+| Sec. 5.2, Fig. S10, Table S19 (VSB-30, residual tests, model-error bound) | `scripts/run_vsb30_validation.py`, `scripts/run_validation_stats.py` | `results/vsb30_validation.json`, `results/vsb30_zstats.json` |
+| Sec. 5.2, Table S14 (launch-site atmosphere of the VSB-30 flights) | `scripts/run_site_bias.py` | `results/site_bias.json` |
+| Sec. 5.2, Table S18 (ten-flight calibration) | `scripts/run_multiflight_calibration.py` | `results/multiflight_calibration.json` |
+| Sec. 5.2, Fig. S2 (k_w calibration) | `scripts/run_wind_calibration.py` | `results/wind_calibration.json` |
+| Sec. 5.3, Fig. S7, Table S4 (HyShot 2) | `scripts/run_hyshot_validation.py` | `results/hyshot_validation.json` |
+| Sec. 5.4, Table S20 (validation domain) | `scripts/run_validation_domain.py` | `results/validation_domain.json` |
+| Sec. 5.4, Tables S5–S6 (thrust shape, aerodynamic representation) | `scripts/run_thrust_shape.py`, `scripts/run_aero_sensitivity.py` | `results/thrust_shape.json`, `results/aero_sensitivity.json` |
 | S2-H, S4-B (geometry-based stability derivatives and drag) | `scripts/run_geometric_aero.py`, `scripts/run_geometric_drag.py`, `scripts/run_stability_check.py` | `results/geometric_aero.json`, `results/geometric_drag.json`, `results/stability_check.json` |
-| Sec. 5, Table S10 (nozzle exit and ambient-pressure thrust loss; held-out statistics of each variant) | `scripts/run_thrust_pressure.py` | `results/thrust_pressure.json` |
+| Sec. 5.4, Table S10 (nozzle exit and ambient-pressure thrust loss; held-out statistics of each variant) | `scripts/run_thrust_pressure.py` | `results/thrust_pressure.json` |
 | Sec. 5.4, Table S13 (residual dispersion as an equivalent tip-off) | `scripts/run_tipoff_check.py` | `results/tipoff_check.json` |
 | Sec. 4.2, S4-A (stage-mass sensitivity, recalibrated on V01) | `scripts/run_stage_mass_sensitivity.py` | `results/stage_mass_sensitivity.json` |
-| Sec. 6.3, Table 6 (missions with and without the objective window) | `scripts/run_light_mission.py` | `results/light_mission.json` |
-| Sec. 5 (effect of the HyShot 2 q bias on Concepts B and C) | `scripts/run_q_bias.py` | `results/q_bias.json` |
-| Table 4, Figs. 3–4, Table S7, Figs. S3 and S8 (case study) | `scripts/run_casestudy.py` | `results/casestudy.json` |
+| Sec. 5.3 (effect of the HyShot 2 q bias on Concepts B and C) | `scripts/run_q_bias.py` | `results/q_bias.json` |
+| Table 3, Figs. 2–3, Table S7, Figs. S3 and S8 (case study) | `scripts/run_casestudy.py` | `results/casestudy.json` |
 | Sec. 4.3, S4-A (heating checks) | `scripts/run_thermal_model_check.py`, `scripts/run_aerothermal_check.py` | `results/thermal_model_check.json`, `results/aerothermal_check.json` |
-| Sec. 6.3, S4-A, Table S11 (transient leading-edge temperature, heat loads) | `scripts/run_le_transient.py` | `results/le_transient.json` |
-| Table 5 (inverse design, nominal mass ceilings) | `scripts/run_optimizer.py` | `results/optimizer.json` |
-| Table 6, Figs. S4 and S9 (Monte Carlo; every set and concept uses the same draws, paired tests) | `scripts/run_montecarlo.py` | `results/montecarlo.json` |
+| Sec. 6.4, S4-A, Table S11 (transient leading-edge temperature, heat loads) | `scripts/run_le_transient.py` | `results/le_transient.json` |
+| Sec. 6.2, Table S22 (inverse design, nominal mass ceilings) | `scripts/run_optimizer.py` | `results/optimizer.json` |
+| Sec. 6.2, Table 4 (missions with and without the objective window) | `scripts/run_light_mission.py` | `results/light_mission.json` |
+| Sec. 6.3, Fig. 4 (closed-form law of the window dwell, velocity chart) | `scripts/run_window_law.py` | `results/window_law.json` |
+| Table 5, Figs. S4 and S9 (Monte Carlo; every set and concept uses the same draws, paired tests) | `scripts/run_montecarlo.py` | `results/montecarlo.json` |
 | S4-C, Table S12 (Concept D: attitude error at S30 ignition) | `scripts/run_ignition_check.py` | `results/ignition_check.json` |
 | Table S8 (rank correlations) | `scripts/run_mc_sensitivity.py` | `results/mc_sensitivity.json` |
-| Sec. 6.4, Table S9, Fig. S5 (selection under uncertainty, useful test time) | `scripts/run_robust_selection.py` | `results/robust_selection.json` |
-| Sec. 6.4, Table S17 (selected settings of D under the epistemic alternatives) | `scripts/run_robust_epistemic.py` | `results/robust_epistemic.json` |
-| Sec. 6.4, Table S15 (local screen of Concept D, independent confirmation) | `scripts/run_robust_local.py` | `results/robust_local.json` |
+| Sec. 6.5, Table S9, Fig. S5 (selection under uncertainty, useful test time) | `scripts/run_robust_selection.py` | `results/robust_selection.json` |
+| Sec. 6.5, Table S17 (selected settings of D under the epistemic alternatives) | `scripts/run_robust_epistemic.py` | `results/robust_epistemic.json` |
+| Sec. 6.5, Table S15 (local screen of Concept D, independent confirmation) | `scripts/run_robust_local.py` | `results/robust_local.json` |
 | S3-E, S4-C (mass margins, fixed-β and fixed-geometry vehicles) | `scripts/run_mass_budget.py` | `results/mass_budget.json` |
-| Table 5, Table S16, Fig. S6 (probabilistic mass ceilings, interpolated grid proportions with bootstrap band) | `scripts/run_mass_ceiling_mc.py` | `results/mass_ceiling_mc.json`, `results/mass_ceiling_mc_outcomes.json` |
-| Table 7 (concept comparison) | synthesis of the results above | — |
-| All figures | `scripts/make_figures.py` | `figures/` (generated) |
+| Table S22, Table S16, Fig. S6 (probabilistic mass ceilings, interpolated grid proportions with bootstrap band) | `scripts/run_mass_ceiling_mc.py` | `results/mass_ceiling_mc.json`, `results/mass_ceiling_mc_outcomes.json` |
+| Sec. 6.6, Table 6 (concept comparison, campaign size) | synthesis of the results above | — |
+| All figures and the graphical abstract | `scripts/make_figures.py` | `figures/` (generated) |
 
 `results/manuscript_values.json` lists every computed number printed in the article and its Supplementary Material; its keys are the placeholder names used in the manuscript source. It is regenerated from the result files above by `scripts/fill_manuscript.py` (the last step of `run_all.sh`; without the manuscript templates, which are not part of this repository, the script writes only this file), so each printed value can be traced to its result file and script.
 
@@ -136,7 +137,7 @@ Results were produced with Python 3.13 on Linux (eight cores), and the paper tes
 
 ## Archive
 
-Each release of this repository is archived on Zenodo under the concept DOI [10.5281/zenodo.24568161](https://doi.org/10.5281/zenodo.24568161), which resolves to the latest version. Version 2.5.2 (DOI [10.5281/zenodo.24720711](https://doi.org/10.5281/zenodo.24720711)) accompanies the Acta Astronautica submission; it adds `scripts/run_light_mission.py` (missions with lighter test vehicles that meet the objective window, Table 6 of the paper) and its keys in the script that writes the numbers of the paper, with all other results unchanged. Version 2.5.1 (DOI [10.5281/zenodo.24604710](https://doi.org/10.5281/zenodo.24604710)) differs from version 2.5 only in the script that writes the numbers of the paper (conventional half-up rounding, elevations printed with their decimals) and in figure labels. Version 2.5: it adopts the stage masses of the IAE motor table (Palmerio, 2017; Kasemodel, 2010), sets the nominal elevation of Concept D to the optimum of the inverse design, and recomputes every result with the released code; the run was resumed once, from `scripts/run_robust_selection.py`, after the candidate grid of Concept D was centred on the new nominal setting (`results/chain_run.log`). Version 2.4, the earlier submission version, has the DOI [10.5281/zenodo.24568162](https://doi.org/10.5281/zenodo.24568162). The table, figure and section references of the paper test cases and of the workbench follow the submitted manuscript.
+Each release of this repository is archived on Zenodo under the concept DOI [10.5281/zenodo.24568161](https://doi.org/10.5281/zenodo.24568161), which resolves to the latest version. Version 2.6 accompanies the Acta Astronautica submission; it adds `scripts/run_window_law.py` (closed-form law of the window dwell and velocity chart, Section 6.3 and Fig. 4 of the paper), its test (`tests/test_window_law.py`), the campaign-size keys of the script that writes the numbers of the paper and the graphical abstract, and follows the numbering of the submitted manuscript (the dispersion table, the inverse-design table and the VSB-30 validation figure are now Tables S21–S22 and Fig. S10); all other results are unchanged. Version 2.5.2 (DOI [10.5281/zenodo.24720711](https://doi.org/10.5281/zenodo.24720711)) adds `scripts/run_light_mission.py` (missions with lighter test vehicles that meet the objective window, Table 4 of the paper) and its keys in the script that writes the numbers of the paper, with all other results unchanged. Version 2.5.1 (DOI [10.5281/zenodo.24604710](https://doi.org/10.5281/zenodo.24604710)) differs from version 2.5 only in the script that writes the numbers of the paper (conventional half-up rounding, elevations printed with their decimals) and in figure labels. Version 2.5: it adopts the stage masses of the IAE motor table (Palmerio, 2017; Kasemodel, 2010), sets the nominal elevation of Concept D to the optimum of the inverse design, and recomputes every result with the released code; the run was resumed once, from `scripts/run_robust_selection.py`, after the candidate grid of Concept D was centred on the new nominal setting (`results/chain_run.log`). Version 2.4, the earlier submission version, has the DOI [10.5281/zenodo.24568162](https://doi.org/10.5281/zenodo.24568162). The table, figure and section references of the paper test cases and of the workbench follow the manuscript submitted with version 2.6.
 
 ## Authors
 

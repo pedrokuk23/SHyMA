@@ -1,0 +1,6589 @@
+{
+ "rows": [
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 55.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.5242923768916015,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 15.16734735498309
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 54.90089999999785,
+    "alt_km": 25.630581575498915,
+    "mach": 6.087898862634649,
+    "hdot": 621.6868886958182,
+    "vx": 1709.5969626228668,
+    "H": 6369.522423743854,
+    "a": 298.81001721862447,
+    "speed_term": -0.01245970202332682,
+    "density_term": -0.09760337547103028
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 57.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 11.164138615968255,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 12.187048920779512
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 51.1208999999986,
+    "alt_km": 26.553889533985405,
+    "mach": 6.528468395095445,
+    "hdot": 831.6767760786951,
+    "vx": 1769.0420503686883,
+    "H": 6397.627014620983,
+    "a": 299.42520341795057,
+    "speed_term": -0.012253400165423287,
+    "density_term": -0.12999769667378247
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 60.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.755128200887377,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 9.873130401556455
+   },
+   "objective": {
+    "dwell": 2.396320356005724,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "mach_lo"
+    ],
+    "law": 5.090412388157381
+   },
+   "objective_q30": {
+    "dwell": 2.396320356005724,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "mach_lo"
+    ],
+    "law": 6.896264921673874
+   },
+   "qmid": {
+    "t": 48.40089999999914,
+    "alt_km": 27.136918352444656,
+    "mach": 6.826940428937016,
+    "hdot": 1025.9211625207395,
+    "vx": 1771.1285645303637,
+    "H": 6415.37788774121,
+    "a": 299.8129250916506,
+    "speed_term": -0.012320657226625146,
+    "density_term": -0.15991593643783875
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 62.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.684627854781297,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 8.456213760391918
+   },
+   "objective": {
+    "dwell": 1.0192074932443305,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 4.431049019633284
+   },
+   "objective_q30": {
+    "dwell": 2.5416938611486657,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 6.077067178956583
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 65.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 2.3990972683540193,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 7.150944888023476
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.5344278697659632,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 5.381025992603744
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 67.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.6423319627272974,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 6.5233231590402685
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 70.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 72.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 300.0,
+   "el": 75.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 55.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 56.24089999999758,
+    "alt_km": 24.652789445715957,
+    "mach": 5.6492905904644175,
+    "hdot": 533.476406009974,
+    "vx": 1597.661704749295,
+    "H": 6339.767953999875,
+    "a": 298.156950454467,
+    "speed_term": -0.01351167543656972,
+    "density_term": -0.08414762336425799
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 57.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.534892743426475,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 12.875438136508079
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 52.06089999999841,
+    "alt_km": 25.688292570767924,
+    "mach": 6.1159731509655115,
+    "hdot": 740.9710472916796,
+    "vx": 1670.8171778068377,
+    "H": 6371.27885386123,
+    "a": 298.848511509333,
+    "speed_term": -0.013068813708457694,
+    "density_term": -0.11629863710056008
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 60.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 9.149589154103829,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 10.855437459171142
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.100899999999,
+    "alt_km": 26.333239495412446,
+    "mach": 6.428166225353501,
+    "hdot": 931.9038796706117,
+    "vx": 1683.0338913133926,
+    "H": 6390.909919434634,
+    "a": 299.27831878314845,
+    "speed_term": -0.01310456662153598,
+    "density_term": -0.145817088868161
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 62.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.731743114529941,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 9.181957012263728
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 65.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 3.22571666557927,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 8.045768035192026
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 67.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 1.3176028223447815,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 6.9219758164003595
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 70.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 72.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 350.0,
+   "el": 75.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 55.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 57.680899999997294,
+    "alt_km": 23.65643080993183,
+    "mach": 5.23187510008426,
+    "hdot": 450.6087743910926,
+    "vx": 1489.7732979236946,
+    "H": 6309.4575724466,
+    "a": 297.4898018068322,
+    "speed_term": -0.014671611544748435,
+    "density_term": -0.0714179894574299
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 57.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 53.06089999999821,
+    "alt_km": 24.8340796455238,
+    "mach": 5.731790009082578,
+    "hdot": 656.5779719968701,
+    "vx": 1578.5655578147387,
+    "H": 6345.283990401229,
+    "a": 298.27815716808306,
+    "speed_term": -0.014016986103071328,
+    "density_term": -0.1034749544685632
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 60.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 3.611117903090303,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "mach_lo"
+    ],
+    "law": 11.198158397886134
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.86089999999885,
+    "alt_km": 25.571336874571628,
+    "mach": 6.05974497385815,
+    "hdot": 844.6934947745692,
+    "vx": 1601.3448666778545,
+    "H": 6367.719328247874,
+    "a": 298.77049403470556,
+    "speed_term": -0.013866280378802536,
+    "density_term": -0.13265243821715256
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 62.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.052160110316791,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "mach_lo"
+    ],
+    "law": 9.912924714815233
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 47.48089999999932,
+    "alt_km": 26.03187989129685,
+    "mach": 6.282843371548275,
+    "hdot": 1019.0434086371378,
+    "vx": 1578.7361434285028,
+    "H": 6381.736567328117,
+    "a": 299.07757359013596,
+    "speed_term": -0.01407272711192577,
+    "density_term": -0.15968120869391939
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 65.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.098434950005419,
+    "met": true,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 8.66107047978063
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 67.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 2.0236712552798295,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 7.7279927088842495
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 70.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.4207953002822862,
+    "met": false,
+    "bounds": [
+     "t_min",
+     "q_lo"
+    ],
+    "law": 6.745145970829929
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 72.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 400.0,
+   "el": 75.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 55.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 60.08089999999682,
+    "alt_km": 21.90549607549794,
+    "mach": 4.569777334726536,
+    "hdot": 327.27479259490025,
+    "vx": 1313.940249287583,
+    "H": 6256.214299038813,
+    "a": 296.3132522070368,
+    "speed_term": -0.01712996173312574,
+    "density_term": -0.05231195367543305
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 57.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 54.72089999999788,
+    "alt_km": 23.43957731185481,
+    "mach": 5.148554176837393,
+    "hdot": 533.6029064144138,
+    "vx": 1434.8878712391722,
+    "H": 6302.861846339028,
+    "a": 297.3443735518444,
+    "speed_term": -0.015759808042836554,
+    "density_term": -0.08466041608136363
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 60.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 51.08089999999861,
+    "alt_km": 24.37282254441269,
+    "mach": 5.5303955685757105,
+    "hdot": 722.0326587326399,
+    "vx": 1481.286799858925,
+    "H": 6331.25010033522,
+    "a": 297.96966022541886,
+    "speed_term": -0.015351176656138,
+    "density_term": -0.11404266887109869
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 62.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 48.44089999999913,
+    "alt_km": 24.974218587648124,
+    "mach": 5.78878729040578,
+    "hdot": 896.0097688717688,
+    "vx": 1476.625945286427,
+    "H": 6349.54813428182,
+    "a": 298.37181258137565,
+    "speed_term": -0.015324082069705723,
+    "density_term": -0.1411139422715966
+   }
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 65.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 67.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 70.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 72.5,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "A",
+   "payload": 450.0,
+   "el": 75.0,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.659417136372099,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.7216397113752855
+   },
+   "objective": {
+    "dwell": 4.131245406128528,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.08955394463663
+   },
+   "objective_q30": {
+    "dwell": 5.614332005604979,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.581440630357749
+   },
+   "qmid": {
+    "t": 335.8499999999343,
+    "alt_km": 27.33249948371388,
+    "mach": 6.914535910967902,
+    "hdot": -1273.064520723413,
+    "vx": 1637.266130353131,
+    "H": 6421.333290380526,
+    "a": 299.94286095399826,
+    "speed_term": -0.0016710659593299944,
+    "density_term": 0.19825548108996716
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.931723795712685,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.009357000459567
+   },
+   "objective": {
+    "dwell": 3.744010227922672,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.7195559304595927
+   },
+   "objective_q30": {
+    "dwell": 5.086960162360754,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.071689434341599
+   },
+   "qmid": {
+    "t": 363.2899999999585,
+    "alt_km": 27.542328859234228,
+    "mach": 7.025875710750864,
+    "hdot": -1401.3594129368369,
+    "vx": 1575.2111311824456,
+    "H": 6427.7228926244425,
+    "a": 300.0821913435309,
+    "speed_term": -0.0011396351707326682,
+    "density_term": 0.21801801918761018
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.363409505093898,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.450085588165132
+   },
+   "objective": {
+    "dwell": 3.4402846678012224,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.4263102339082376
+   },
+   "objective_q30": {
+    "dwell": 4.6734512942605875,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.670390887159677
+   },
+   "qmid": {
+    "t": 388.9799999999625,
+    "alt_km": 27.715832529929468,
+    "mach": 7.111738157584438,
+    "hdot": -1522.252688185765,
+    "vx": 1496.880469722803,
+    "H": 6433.006631196327,
+    "a": 300.197345070632,
+    "speed_term": -0.0006436253585208048,
+    "density_term": 0.2366316056326956
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.910645589601415,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.00225834535516
+   },
+   "objective": {
+    "dwell": 3.1975846771895817,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.19090031904876
+   },
+   "objective_q30": {
+    "dwell": 4.339971737911981,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.348244217680872
+   },
+   "qmid": {
+    "t": 412.8399999999645,
+    "alt_km": 27.832932334901766,
+    "mach": 7.178794516055849,
+    "hdot": -1635.4575083605919,
+    "vx": 1404.2596556863512,
+    "H": 6436.572847945888,
+    "a": 300.27503527035077,
+    "speed_term": -0.0002118787606138662,
+    "density_term": 0.25408824649324335
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.5452437751222305,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.63995059449675
+   },
+   "objective": {
+    "dwell": 3.00126852436091,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.999952404860788
+   },
+   "objective_q30": {
+    "dwell": 4.070819578616408,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.086868553931557
+   },
+   "qmid": {
+    "t": 434.73999999996664,
+    "alt_km": 27.93719539947994,
+    "mach": 7.230936853884245,
+    "hdot": -1740.405329178739,
+    "vx": 1299.066455402551,
+    "H": 6439.748233853024,
+    "a": 300.3441895881502,
+    "speed_term": 0.00019676330006409643,
+    "density_term": 0.2702598402884178
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.248037145005469,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 5.344190840424345
+   },
+   "objective": {
+    "dwell": 2.8414260077042286,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.844256511817886
+   },
+   "objective_q30": {
+    "dwell": 3.8521071867967294,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.8736186409359963
+   },
+   "qmid": {
+    "t": 454.58999999996746,
+    "alt_km": 28.000409645015374,
+    "mach": 7.271930229539802,
+    "hdot": -1836.5951401896714,
+    "vx": 1182.5667379076087,
+    "H": 6441.673503585464,
+    "a": 300.38610870024974,
+    "speed_term": 0.0005466718548916076,
+    "density_term": 0.2851114914730488
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.986538620992121,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 5.102146616452908
+   },
+   "objective": {
+    "dwell": 2.711151421001773,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.716524906154531
+   },
+   "objective_q30": {
+    "dwell": 3.6741238274977377,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.6992753457511944
+   },
+   "qmid": {
+    "t": 472.2699999999685,
+    "alt_km": 28.046553920398466,
+    "mach": 7.30388533282596,
+    "hdot": -1923.3717902115343,
+    "vx": 1056.0278343272128,
+    "H": 6443.078907927679,
+    "a": 300.4167040264111,
+    "speed_term": 0.0008584645629700846,
+    "density_term": 0.29851749725507526
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.771135480570365,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.905943174254832
+   },
+   "objective": {
+    "dwell": 2.6055015402382082,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.6126170325271727
+   },
+   "objective_q30": {
+    "dwell": 3.529967239870359,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.558143897464324
+   },
+   "qmid": {
+    "t": 487.6599999999694,
+    "alt_km": 28.112362101239153,
+    "mach": 7.328032209132557,
+    "hdot": -2000.058992488266,
+    "vx": 920.658641383601,
+    "H": 6445.083246905166,
+    "a": 300.4603310795256,
+    "speed_term": 0.0011662249897447384,
+    "density_term": 0.3103232209527573
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.600284361809656,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.748263910453233
+   },
+   "objective": {
+    "dwell": 2.520904225212462,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5298381686415885
+   },
+   "objective_q30": {
+    "dwell": 3.414665544762613,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.4441916367451726
+   },
+   "qmid": {
+    "t": 500.69999999997003,
+    "alt_km": 28.130919488134793,
+    "mach": 7.347038213140124,
+    "hdot": -2066.128641531819,
+    "vx": 777.5211647166702,
+    "H": 6445.648459196656,
+    "a": 300.4726322561852,
+    "speed_term": 0.0013950122571950027,
+    "density_term": 0.3205462808918574
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.468097140986458,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.625331989257416
+   },
+   "objective": {
+    "dwell": 2.4547838826149473,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.4644952309954022
+   },
+   "objective_q30": {
+    "dwell": 3.324588342157881,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.3554760057737623
+   },
+   "qmid": {
+    "t": 511.2699999999704,
+    "alt_km": 28.177363031988964,
+    "mach": 7.360633744886847,
+    "hdot": -2120.902729152768,
+    "vx": 627.8962374308259,
+    "H": 6447.06303537991,
+    "a": 300.5034158717413,
+    "speed_term": 0.001620162887604862,
+    "density_term": 0.32897192372926576
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.369829501574941,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.533225306169053
+   },
+   "objective": {
+    "dwell": 2.4052233081180248,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.415650151145801
+   },
+   "objective_q30": {
+    "dwell": 3.257123027896114,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.289175217862294
+   },
+   "qmid": {
+    "t": 519.3299999999706,
+    "alt_km": 28.192118151701987,
+    "mach": 7.370781398778839,
+    "hdot": -2163.932839806297,
+    "vx": 472.9643516399243,
+    "H": 6447.512448884719,
+    "a": 300.51319507648253,
+    "speed_term": 0.0017757845673629625,
+    "density_term": 0.33562290215982615
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 300.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.302246767782094,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.46944546243085
+   },
+   "objective": {
+    "dwell": 2.3709470096262066,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.381979889642076
+   },
+   "objective_q30": {
+    "dwell": 3.210490363609324,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.2427222153044735
+   },
+   "qmid": {
+    "t": 524.8099999999708,
+    "alt_km": 28.21416149177123,
+    "mach": 7.3773581796893115,
+    "hdot": -2194.7447043863526,
+    "vx": 314.0599445183863,
+    "H": 6448.18385383241,
+    "a": 300.5278039953302,
+    "speed_term": 0.0019001195628874465,
+    "density_term": 0.34036633479083095
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 8.332281010539077,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 8.36076770048528
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 312.03999999986456,
+    "alt_km": 26.526046031672507,
+    "mach": 6.513267659325339,
+    "hdot": -1172.992501199381,
+    "vx": 1557.8960880846869,
+    "H": 6396.779405871204,
+    "a": 299.40667279550553,
+    "speed_term": -0.0020698784735648204,
+    "density_term": 0.18337235455122378
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.493164615152523,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.5498959712197315
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 338.469999999941,
+    "alt_km": 26.779002241771668,
+    "mach": 6.627337528031738,
+    "hdot": -1297.8105287545056,
+    "vx": 1502.4777267448371,
+    "H": 6404.480451550439,
+    "a": 299.57497413403297,
+    "speed_term": -0.001452935664666229,
+    "density_term": 0.20264103209813422
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.845328168985077,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.917693727152473
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 363.2999999999584,
+    "alt_km": 26.940011174070648,
+    "mach": 6.715055493232982,
+    "hdot": -1415.6300110755326,
+    "vx": 1430.2696175464548,
+    "H": 6409.382543146215,
+    "a": 299.68204329952374,
+    "speed_term": -0.0009367776275774868,
+    "density_term": 0.22086839122893626
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.333645202016726,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.415005691883827
+   },
+   "objective": {
+    "dwell": 3.0376473615183386,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 3.4018201539773694
+   },
+   "objective_q30": {
+    "dwell": 3.0376473615183386,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 4.608635059174313
+   },
+   "qmid": {
+    "t": 386.3899999999617,
+    "alt_km": 27.070550970084966,
+    "mach": 6.782814607243014,
+    "hdot": -1525.9434799910432,
+    "vx": 1343.766758445957,
+    "H": 6413.357143347983,
+    "a": 299.7688187910011,
+    "speed_term": -0.00045684039363401815,
+    "density_term": 0.2379320917085947
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.923421024358731,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.0102687566508175
+   },
+   "objective": {
+    "dwell": 3.199472314635784,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.1957133215447846
+   },
+   "objective_q30": {
+    "dwell": 4.342425822435644,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.353547838455778
+   },
+   "qmid": {
+    "t": 407.62999999996424,
+    "alt_km": 27.182425923146308,
+    "mach": 6.835270962326296,
+    "hdot": -1628.2898204183114,
+    "vx": 1244.6527713689516,
+    "H": 6416.763571501239,
+    "a": 299.8431641413877,
+    "speed_term": -6.945689316265746e-06,
+    "density_term": 0.2537556203021149
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.5916865122325135,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.680793064467535
+   },
+   "objective": {
+    "dwell": 3.0215054521966067,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.0223291541655066
+   },
+   "objective_q30": {
+    "dwell": 4.103107255661769,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.116934168175436
+   },
+   "qmid": {
+    "t": 426.9299999999657,
+    "alt_km": 27.24200608928688,
+    "mach": 6.876436112653912,
+    "hdot": -1722.1878800556826,
+    "vx": 1134.207487582146,
+    "H": 6418.577745355903,
+    "a": 299.88274894380083,
+    "speed_term": 0.00036767785730613137,
+    "density_term": 0.2683130045907373
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.322744922766674,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.414222589904986
+   },
+   "objective": {
+    "dwell": 2.877006352735691,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.881611807999901
+   },
+   "objective_q30": {
+    "dwell": 3.906843330161621,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.9240468764192133
+   },
+   "qmid": {
+    "t": 444.1399999999667,
+    "alt_km": 27.315436026065612,
+    "mach": 6.907888450036613,
+    "hdot": -1806.9164667062132,
+    "vx": 1013.8025915128524,
+    "H": 6420.813680891473,
+    "a": 299.9315272699849,
+    "speed_term": 0.0007375279274345443,
+    "density_term": 0.2814154959960369
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.105560469418208,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.198335605215665
+   },
+   "objective": {
+    "dwell": 2.760162735187521,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.7672725209460225
+   },
+   "objective_q30": {
+    "dwell": 3.7481918671162475,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.7687116482088032
+   },
+   "qmid": {
+    "t": 459.17999999996766,
+    "alt_km": 27.354934714650735,
+    "mach": 6.932368819836228,
+    "hdot": -1881.927831123432,
+    "vx": 884.4920427255247,
+    "H": 6422.016431660691,
+    "a": 299.95776186860314,
+    "speed_term": 0.0010422052572189614,
+    "density_term": 0.29304313546217103
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.9322120026930065,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.024439394253692
+   },
+   "objective": {
+    "dwell": 2.666836741770112,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.6759309613799576
+   },
+   "objective_q30": {
+    "dwell": 3.621456595791699,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.6438573764638673
+   },
+   "qmid": {
+    "t": 471.9299999999686,
+    "alt_km": 27.395869227895513,
+    "mach": 6.950790835873841,
+    "hdot": -1946.5442357369707,
+    "vx": 747.4915343627724,
+    "H": 6423.262919475072,
+    "a": 299.9849473629096,
+    "speed_term": 0.0013173476534955656,
+    "density_term": 0.303046015730592
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.797024999756502,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.889429978729538
+   },
+   "objective": {
+    "dwell": 2.59398565629499,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.6041778199190175
+   },
+   "objective_q30": {
+    "dwell": 3.5225655244655627,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.5464033550081893
+   },
+   "qmid": {
+    "t": 482.29999999996886,
+    "alt_km": 27.440456248487347,
+    "mach": 6.964249927403902,
+    "hdot": -2000.176391985224,
+    "vx": 603.9767493862713,
+    "H": 6424.620647282451,
+    "a": 300.0145553667248,
+    "speed_term": 0.0015609792068327234,
+    "density_term": 0.31132988261824895
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.6959407380663265,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.788515772824549
+   },
+   "objective": {
+    "dwell": 2.539491302147894,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.550649101901917
+   },
+   "objective_q30": {
+    "dwell": 3.448587376858484,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.472948341079743
+   },
+   "qmid": {
+    "t": 490.2299999999693,
+    "alt_km": 27.45928343481943,
+    "mach": 6.974148218743667,
+    "hdot": -2042.329780898983,
+    "vx": 455.1544833324277,
+    "H": 6425.193961818943,
+    "a": 300.027056555222,
+    "speed_term": 0.001735885000799456,
+    "density_term": 0.31786274360514544
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 350.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.626064062023943,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.718557422582138
+   },
+   "objective": {
+    "dwell": 2.501808781915429,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5136972904018213
+   },
+   "objective_q30": {
+    "dwell": 3.3974377396314708,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.4227933882529946
+   },
+   "qmid": {
+    "t": 495.6499999999694,
+    "alt_km": 27.478335858828387,
+    "mach": 6.9806539523401865,
+    "hdot": -2072.535457021579,
+    "vx": 302.3498860277759,
+    "H": 6425.774139133754,
+    "a": 300.03970669547664,
+    "speed_term": 0.0018685489403477092,
+    "density_term": 0.32253475023337397
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 9.070528989791342,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 9.054408127285448
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 290.71999999988395,
+    "alt_km": 25.767954117387532,
+    "mach": 6.144421914446705,
+    "hdot": -1081.234692014806,
+    "vx": 1484.5704638389896,
+    "H": 6373.703442665011,
+    "a": 298.90163793187287,
+    "speed_term": -0.0024672718667301634,
+    "density_term": 0.16963994351809905
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 8.099636415241662,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 8.12442015767143
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 316.2999999998607,
+    "alt_km": 26.021974401816724,
+    "mach": 6.263152724015201,
+    "hdot": -1203.1448906298494,
+    "vx": 1435.6349789438173,
+    "H": 6381.435108906719,
+    "a": 299.0709726201503,
+    "speed_term": -0.0018146744595982699,
+    "density_term": 0.1885382943016363
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.35955647048155,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.408686196448087
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 340.3499999999457,
+    "alt_km": 26.21456705311127,
+    "mach": 6.353056873431992,
+    "hdot": -1318.1677017838576,
+    "vx": 1369.5214113302054,
+    "H": 6387.2974856055525,
+    "a": 299.1992856431432,
+    "speed_term": -0.0012254032895189495,
+    "density_term": 0.20637330651257238
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.780601898222358,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.845781489904236
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 362.76999999995843,
+    "alt_km": 26.357136015713216,
+    "mach": 6.422066986437373,
+    "hdot": -1425.9767272289773,
+    "vx": 1288.8021966913768,
+    "H": 6391.637397804215,
+    "a": 299.2942304409171,
+    "speed_term": -0.0006967302366030232,
+    "density_term": 0.2231003792109449
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.319808837512028,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.3935800419483
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 383.4399999999616,
+    "alt_km": 26.470179620410317,
+    "mach": 6.475271585851274,
+    "hdot": -1526.087274054522,
+    "vx": 1195.3388638402591,
+    "H": 6395.078667074071,
+    "a": 299.36948820329087,
+    "speed_term": -0.0002116751783683095,
+    "density_term": 0.23863463664830098
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.949290936299519,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.029771008692563
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 402.2599999999635,
+    "alt_km": 26.533701294538567,
+    "mach": 6.516734462892633,
+    "hdot": -1618.0047093672492,
+    "vx": 1090.5005327564918,
+    "H": 6397.012441740091,
+    "a": 299.4117677155265,
+    "speed_term": 0.000197416786794185,
+    "density_term": 0.25293130568417743
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.650213560295867,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.73388566907797
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 419.079999999965,
+    "alt_km": 26.602079564363695,
+    "mach": 6.548421882380389,
+    "hdot": -1701.0251629647437,
+    "vx": 975.667336271927,
+    "H": 6399.094106363658,
+    "a": 299.45727212699325,
+    "speed_term": 0.0005913565187509674,
+    "density_term": 0.26582280783668083
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.409512426115896,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.4959924843519605
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 433.789999999966,
+    "alt_km": 26.67307311407104,
+    "mach": 6.572382752309444,
+    "hdot": -1774.5347371573866,
+    "vx": 851.9708997803967,
+    "H": 6401.255434754506,
+    "a": 299.5045086099065,
+    "speed_term": 0.0009608337736338379,
+    "density_term": 0.2772166733923565
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.217927467136633,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.305712327608196
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 446.30999999996703,
+    "alt_km": 26.699280442780815,
+    "mach": 6.590962966094617,
+    "hdot": -1837.9664602706162,
+    "vx": 720.4861481656592,
+    "H": 6402.0533009238525,
+    "a": 299.5219438493317,
+    "speed_term": 0.001241884834328728,
+    "density_term": 0.28709015278041927
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.068839671038916,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.157624033810982
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 456.5099999999675,
+    "alt_km": 26.74239987957757,
+    "mach": 6.604340239722001,
+    "hdot": -1890.637095390676,
+    "vx": 582.4927807221507,
+    "H": 6403.3660619582015,
+    "a": 299.550627874015,
+    "speed_term": 0.0015053190852111148,
+    "density_term": 0.29525675669594686
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.957512046838019,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.046620146450331
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 464.33999999996774,
+    "alt_km": 26.74565317214839,
+    "mach": 6.614387903592356,
+    "hdot": -1932.0762831968132,
+    "vx": 439.16079029450964,
+    "H": 6403.465106423064,
+    "a": 299.5527919106657,
+    "speed_term": 0.001677156145511449,
+    "density_term": 0.3017235592115312
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 400.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.880661223537857,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.970014321808175
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 469.7099999999682,
+    "alt_km": 26.762128437120467,
+    "mach": 6.620844057871312,
+    "hdot": -1961.7757426127007,
+    "vx": 291.8427288210887,
+    "H": 6403.966696360635,
+    "a": 299.56375071173716,
+    "speed_term": 0.0018188997457502785,
+    "density_term": 0.3063375928746748
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 262.4199999999097,
+    "alt_km": 24.62047047863435,
+    "mach": 5.625656878985106,
+    "hdot": -956.1646065916249,
+    "vx": 1377.9596979622456,
+    "H": 6338.784662046076,
+    "a": 298.1353367919988,
+    "speed_term": -0.003293463218790428,
+    "density_term": 0.1508435224683887
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 287.5999999998868,
+    "alt_km": 24.939881625610404,
+    "mach": 5.771726835050121,
+    "hdot": -1077.270839992959,
+    "vx": 1343.402690868686,
+    "H": 6348.503359934035,
+    "a": 298.3488681525248,
+    "speed_term": -0.002481554606425459,
+    "density_term": 0.16968894539643947
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 311.3199999998652,
+    "alt_km": 25.190599138598888,
+    "mach": 5.880467529286832,
+    "hdot": -1191.5784341061149,
+    "vx": 1289.0404279634058,
+    "H": 6356.132580320341,
+    "a": 298.5163547823706,
+    "speed_term": -0.001746719056897163,
+    "density_term": 0.1874690968208314
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 333.46999999993557,
+    "alt_km": 25.391612553707326,
+    "mach": 5.9629880140291505,
+    "hdot": -1298.7271475151817,
+    "vx": 1218.4964056930053,
+    "H": 6362.249745434033,
+    "a": 298.650560281216,
+    "speed_term": -0.0010789382290129113,
+    "density_term": 0.2041301739918703
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 3.1002320273290707,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "alt_lo"
+    ],
+    "law": 6.8323614353448
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 353.94999999995656,
+    "alt_km": 25.5331407516459,
+    "mach": 6.026486570514011,
+    "hdot": -1398.3206287271953,
+    "vx": 1134.0536156572973,
+    "H": 6366.556901274858,
+    "a": 298.7450095667074,
+    "speed_term": -0.000512283238026012,
+    "density_term": 0.21963529901809115
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.576833212040128,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 6.463062291750648
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 372.62999999995964,
+    "alt_km": 25.63101294066757,
+    "mach": 6.0755639768689,
+    "hdot": -1489.7721322965388,
+    "vx": 1037.49962476113,
+    "H": 6369.5355722355625,
+    "a": 298.8103049680688,
+    "speed_term": -3.041530178642851e-05,
+    "density_term": 0.2338902287931901
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.309386410600155,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 6.153365461103459
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 389.3799999999619,
+    "alt_km": 25.697281428950838,
+    "mach": 6.113549775195396,
+    "hdot": -1572.4715678966936,
+    "vx": 930.3162707183762,
+    "H": 6371.552456112701,
+    "a": 298.85450673341336,
+    "speed_term": 0.000389383846764936,
+    "density_term": 0.24679567165583097
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.6067258699646345,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 5.896762197972412
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 404.0599999999636,
+    "alt_km": 25.764175145437942,
+    "mach": 6.1424732818584085,
+    "hdot": -1645.7377524828605,
+    "vx": 813.8607039266766,
+    "H": 6373.588409955094,
+    "a": 298.8991179722827,
+    "speed_term": 0.0007829446668737539,
+    "density_term": 0.25821211641346886
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.607236165643883,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.683880999224943
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 416.5599999999645,
+    "alt_km": 25.82762685892545,
+    "mach": 6.1642191263134,
+    "hdot": -1708.9461862125145,
+    "vx": 689.344135171904,
+    "H": 6375.519642334856,
+    "a": 298.9414267323113,
+    "speed_term": 0.0011375121572742822,
+    "density_term": 0.26804814071385413
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.434930141285406,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.51388247590391
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 426.7899999999655,
+    "alt_km": 25.866577543143183,
+    "mach": 6.180520049338995,
+    "hdot": -1761.5117588794978,
+    "vx": 557.9829780701515,
+    "H": 6376.7051728991855,
+    "a": 298.9673951489056,
+    "speed_term": 0.001418516121612085,
+    "density_term": 0.27624168141972005
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.306717347439189,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.38741486311808
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 434.6599999999661,
+    "alt_km": 25.884857581044546,
+    "mach": 6.1923787555381935,
+    "hdot": -1802.8719079929967,
+    "vx": 421.0886164421205,
+    "H": 6377.261561077046,
+    "a": 298.9795815610881,
+    "speed_term": 0.00162593567261056,
+    "density_term": 0.2827031462840788
+   }
+  },
+  {
+   "concept": "B",
+   "payload": 450.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.218407386947888,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.299512900391691
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 440.0999999999666,
+    "alt_km": 25.88579902767297,
+    "mach": 6.2005071682046005,
+    "hdot": -1832.5571603624053,
+    "vx": 280.0284913053824,
+    "H": 6377.290214610181,
+    "a": 298.9802091624265,
+    "speed_term": 0.001759944496606929,
+    "density_term": 0.2873567140106109
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.541786878251742,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.687393067407388
+   },
+   "objective": {
+    "dwell": 4.048979459939176,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.065060292703748
+   },
+   "objective_q30": {
+    "dwell": 5.5149875071921315,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.55204132916732
+   },
+   "qmid": {
+    "t": 335.8999999999347,
+    "alt_km": 27.42427586283814,
+    "mach": 6.964641473189241,
+    "hdot": -1281.535597146723,
+    "vx": 1650.2539834059646,
+    "H": 6424.127952654568,
+    "a": 300.0038111698532,
+    "speed_term": 0.000970668481199764,
+    "density_term": 0.1994878692628108
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.837277357535413,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.983530820174999
+   },
+   "objective": {
+    "dwell": 3.6777330801203902,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.6993468206230724
+   },
+   "objective_q30": {
+    "dwell": 5.006964961014091,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.048203170970134
+   },
+   "qmid": {
+    "t": 363.2999999999589,
+    "alt_km": 27.63175558624044,
+    "mach": 7.06949418372513,
+    "hdot": -1409.6118481609751,
+    "vx": 1585.9499881506601,
+    "H": 6430.446177153949,
+    "a": 300.1415498214277,
+    "speed_term": 0.0014514269007694352,
+    "density_term": 0.21920902676536438
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.285023065187829,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.427799061551251
+   },
+   "objective": {
+    "dwell": 3.385159174755813,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.409760390198176
+   },
+   "objective_q30": {
+    "dwell": 4.605785590786411,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.650281053501192
+   },
+   "qmid": {
+    "t": 388.9799999999625,
+    "alt_km": 27.782186564192177,
+    "mach": 7.151048466424006,
+    "hdot": -1530.4178452365982,
+    "vx": 1505.856742177172,
+    "H": 6435.027385572365,
+    "a": 300.24137066211847,
+    "speed_term": 0.001888652501418977,
+    "density_term": 0.23782615885487404
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.843801444788596,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.982963593787115
+   },
+   "objective": {
+    "dwell": 3.1504935504464697,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.176659895742673
+   },
+   "objective_q30": {
+    "dwell": 4.282185202096343,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.330866247261355
+   },
+   "qmid": {
+    "t": 412.82999999996497,
+    "alt_km": 27.888992965475655,
+    "mach": 7.2148613065197855,
+    "hdot": -1643.5489194715442,
+    "vx": 1411.872373436725,
+    "H": 6438.280180922094,
+    "a": 300.3122207330105,
+    "speed_term": 0.0022870186594994403,
+    "density_term": 0.25527763211388455
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.486895588039829,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.623236725740739
+   },
+   "objective": {
+    "dwell": 2.9601415295541074,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.9876220409857677
+   },
+   "objective_q30": {
+    "dwell": 4.020403151825917,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.071747122127205
+   },
+   "qmid": {
+    "t": 434.71999999996666,
+    "alt_km": 27.993058067545295,
+    "mach": 7.264277388896635,
+    "hdot": -1748.402588327143,
+    "vx": 1305.5427858301066,
+    "H": 6441.449590786078,
+    "a": 300.38123400944403,
+    "speed_term": 0.0026700527904577886,
+    "density_term": 0.2714299884963903
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.190045311810877,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 5.329001214304511
+   },
+   "objective": {
+    "dwell": 2.804818447701564,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.8325467369411017
+   },
+   "objective_q30": {
+    "dwell": 3.807262139081729,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.859931172158124
+   },
+   "qmid": {
+    "t": 454.5699999999675,
+    "alt_km": 28.045230751386843,
+    "mach": 7.303466425785575,
+    "hdot": -1844.5784550176945,
+    "vx": 1188.0672482817727,
+    "H": 6443.038598525246,
+    "a": 300.4158267669758,
+    "speed_term": 0.0029994174562677943,
+    "density_term": 0.2862901450629059
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.930000474171152,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 5.088152162406409
+   },
+   "objective": {
+    "dwell": 2.6779795497126315,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.706432683227775
+   },
+   "objective_q30": {
+    "dwell": 3.6335088671095264,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.686726045314873
+   },
+   "qmid": {
+    "t": 472.2299999999685,
+    "alt_km": 28.12294781630952,
+    "mach": 7.3331026122326035,
+    "hdot": -1931.241161960071,
+    "vx": 1060.7042894894967,
+    "H": 6445.405653165592,
+    "a": 300.46734812667205,
+    "speed_term": 0.0033237547831403195,
+    "density_term": 0.299630661882633
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.718532279516694,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.892937756591931
+   },
+   "objective": {
+    "dwell": 2.5749808758603763,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.6032777033904386
+   },
+   "objective_q30": {
+    "dwell": 3.492611698169185,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.5465505478175943
+   },
+   "qmid": {
+    "t": 487.6399999999694,
+    "alt_km": 28.145909342769535,
+    "mach": 7.356796946439385,
+    "hdot": -2007.9845191230634,
+    "vx": 924.5014654653475,
+    "H": 6446.105007378051,
+    "a": 300.4825681948565,
+    "speed_term": 0.003584079148109967,
+    "density_term": 0.3115035384662171
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.551253482161258,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.736012710235186
+   },
+   "objective": {
+    "dwell": 2.492423047638283,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5205373806856124
+   },
+   "objective_q30": {
+    "dwell": 3.379793313484072,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.434133373614146
+   },
+   "qmid": {
+    "t": 500.65999999997007,
+    "alt_km": 28.203346105721778,
+    "mach": 7.37393650663783,
+    "hdot": -2073.9560493985427,
+    "vx": 780.6736517462365,
+    "H": 6447.854425471523,
+    "a": 300.52063634910985,
+    "speed_term": 0.003837202804496785,
+    "density_term": 0.3216505697159683
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.421733256878895,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.613696329516806
+   },
+   "objective": {
+    "dwell": 2.4278184151660867,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.4562526186884983
+   },
+   "objective_q30": {
+    "dwell": 3.2915940064395954,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.3459737115953314
+   },
+   "qmid": {
+    "t": 511.24999999997044,
+    "alt_km": 28.20696403526794,
+    "mach": 7.387628370048295,
+    "hdot": -2128.7913557394213,
+    "vx": 630.3367774462943,
+    "H": 6447.964618427182,
+    "a": 300.52303406972277,
+    "speed_term": 0.004019649652071922,
+    "density_term": 0.3301493543645849
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.325418996197868,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.5220499845795645
+   },
+   "objective": {
+    "dwell": 2.379377899474207,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.407752211656619
+   },
+   "objective_q30": {
+    "dwell": 3.225506517005897,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.279267783940612
+   },
+   "qmid": {
+    "t": 519.3099999999706,
+    "alt_km": 28.220954088629224,
+    "mach": 7.397214283353048,
+    "hdot": -2171.8160472830023,
+    "vx": 474.759887126069,
+    "H": 6448.39073275081,
+    "a": 300.53230553152,
+    "speed_term": 0.004171883884998419,
+    "density_term": 0.33679969736519527
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 300.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.2591532209359,
+    "met": true,
+    "bounds": [
+     "alt_hi",
+     "q_hi"
+    ],
+    "law": 4.458584276668466
+   },
+   "objective": {
+    "dwell": 2.345856822158453,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.3743341821407244
+   },
+   "objective_q30": {
+    "dwell": 3.1797855260600727,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.2338976189984265
+   },
+   "qmid": {
+    "t": 524.7899999999709,
+    "alt_km": 28.242663515015504,
+    "mach": 7.403350233017792,
+    "hdot": -2202.6095357510735,
+    "vx": 315.22931109003247,
+    "H": 6449.051972738146,
+    "a": 300.54669211495104,
+    "speed_term": 0.0042895963698935296,
+    "density_term": 0.3415400503922264
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 8.16307801188924,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 8.314629532516634
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 312.0999999998645,
+    "alt_km": 26.67400022349879,
+    "mach": 6.577120195798684,
+    "hdot": -1183.1985699256468,
+    "vx": 1574.9517840928627,
+    "H": 6401.283669052975,
+    "a": 299.5051254180097,
+    "speed_term": 0.001197085463977812,
+    "density_term": 0.18483770304475394
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.359049428419496,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.511485763425841
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 338.49999999994145,
+    "alt_km": 26.88869257429242,
+    "mach": 6.682469230286448,
+    "hdot": -1307.864998864268,
+    "vx": 1516.2608334512179,
+    "H": 6407.8200563836845,
+    "a": 299.6479217362689,
+    "speed_term": 0.001712317901174383,
+    "density_term": 0.20410451407126035
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.735094107589305,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.885020040921728
+   },
+   "objective": {
+    "dwell": 2.285809108999672,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 3.6214534273148846
+   },
+   "objective_q30": {
+    "dwell": 2.285809108999672,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 4.906184476206554
+   },
+   "qmid": {
+    "t": 363.3099999999588,
+    "alt_km": 27.024853004907257,
+    "mach": 6.764352468217266,
+    "hdot": -1425.5930487777964,
+    "vx": 1441.7311359152966,
+    "H": 6411.965729019742,
+    "a": 299.73844462355663,
+    "speed_term": 0.0021693283692756056,
+    "density_term": 0.22233322962500304
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.240369922372963,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.388639654170831
+   },
+   "objective": {
+    "dwell": 3.3535990309636077,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.3876901004881086
+   },
+   "objective_q30": {
+    "dwell": 3.8828939494246697,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 4.603832767300057
+   },
+   "qmid": {
+    "t": 386.37999999996214,
+    "alt_km": 27.14940584231913,
+    "mach": 6.827540431760569,
+    "hdot": -1535.7756987926548,
+    "vx": 1353.4297181723416,
+    "H": 6415.758134707576,
+    "a": 299.82122317462375,
+    "speed_term": 0.0026095200607670803,
+    "density_term": 0.2393755603853751
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.842541471449067,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.987215726737935
+   },
+   "objective": {
+    "dwell": 3.142606798409247,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.1777885730174384
+   },
+   "objective_q30": {
+    "dwell": 4.2763171829890325,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.332625879332624
+   },
+   "qmid": {
+    "t": 407.60999999996426,
+    "alt_km": 27.253213510510513,
+    "mach": 6.87653193009161,
+    "hdot": -1638.0244468819346,
+    "vx": 1252.8221347280564,
+    "H": 6418.918996398606,
+    "a": 299.89019443912156,
+    "speed_term": 0.003021139857085425,
+    "density_term": 0.25518696338136737
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.520092408956657,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.661108394693702
+   },
+   "objective": {
+    "dwell": 2.971118546865114,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.0068005503604947
+   },
+   "objective_q30": {
+    "dwell": 4.042366591614211,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.098971607446585
+   },
+   "qmid": {
+    "t": 426.8899999999657,
+    "alt_km": 27.3310674404772,
+    "mach": 6.914643453587679,
+    "hdot": -1731.8135067603469,
+    "vx": 1141.1670130972034,
+    "H": 6421.289651216596,
+    "a": 299.9419097983048,
+    "speed_term": 0.003395611777373571,
+    "density_term": 0.2696987055290727
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.258190120032737,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.395611036547562
+   },
+   "objective": {
+    "dwell": 2.831536974573396,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.867162505505422
+   },
+   "objective_q30": {
+    "dwell": 3.852036543707527,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.908086986537897
+   },
+   "qmid": {
+    "t": 444.10999999996716,
+    "alt_km": 27.377110628461466,
+    "mach": 6.944450946371075,
+    "hdot": -1816.5537365728746,
+    "vx": 1019.6187754854807,
+    "H": 6422.691692312161,
+    "a": 299.97248972099067,
+    "speed_term": 0.003724135356697698,
+    "density_term": 0.2828337126546577
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.046384391851802,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.180489019654549
+   },
+   "objective": {
+    "dwell": 2.7184863176400995,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.75423429152746
+   },
+   "objective_q30": {
+    "dwell": 3.69794138873624,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.7527245981835398
+   },
+   "qmid": {
+    "t": 459.1399999999677,
+    "alt_km": 27.428992252342404,
+    "mach": 6.966974227130185,
+    "hdot": -1891.5006345387987,
+    "vx": 889.3330334873257,
+    "H": 6424.271541391121,
+    "a": 300.0069430204994,
+    "speed_term": 0.004027813251817741,
+    "density_term": 0.2944303680739514
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.877120766632856,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.008854691972365
+   },
+   "objective": {
+    "dwell": 2.6280349632226603,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.6637629503091533
+   },
+   "objective_q30": {
+    "dwell": 3.5746793149784253,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.6288752483084137
+   },
+   "qmid": {
+    "t": 471.8899999999686,
+    "alt_km": 27.466582156068647,
+    "mach": 6.984094599997972,
+    "hdot": -1956.0915335332138,
+    "vx": 751.413074763109,
+    "H": 6425.416207513949,
+    "a": 300.0319027216839,
+    "speed_term": 0.0042884627728201384,
+    "density_term": 0.30443032332220593
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.7450226514686165,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.874683425541288
+   },
+   "objective": {
+    "dwell": 2.5573496220345646,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5926271067225395
+   },
+   "objective_q30": {
+    "dwell": 3.4783973428899913,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.5322062016984277
+   },
+   "qmid": {
+    "t": 482.2599999999689,
+    "alt_km": 27.50940097649582,
+    "mach": 6.996462369300872,
+    "hdot": -2009.682966980117,
+    "vx": 607.033950346452,
+    "H": 6426.720118569719,
+    "a": 300.0603315367201,
+    "speed_term": 0.004515377715491665,
+    "density_term": 0.3127074043839607
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.646158153079284,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.774406699983126
+   },
+   "objective": {
+    "dwell": 2.504413783037421,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5395847782147283
+   },
+   "objective_q30": {
+    "dwell": 3.406298944162586,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.4601422435214495
+   },
+   "qmid": {
+    "t": 490.18999999996936,
+    "alt_km": 27.527286665951834,
+    "mach": 7.005616739375773,
+    "hdot": -2051.8264090428165,
+    "vx": 457.40007030230214,
+    "H": 6427.264773995241,
+    "a": 300.0722055204232,
+    "speed_term": 0.004684563045809008,
+    "density_term": 0.3192378844177263
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 350.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.577825529857364,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.704871019261651
+   },
+   "objective": {
+    "dwell": 2.467799884157955,
+    "met": false,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 2.5029771828393077
+   },
+   "objective_q30": {
+    "dwell": 3.3564440314290778,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 3.4095587102781937
+   },
+   "qmid": {
+    "t": 495.6299999999694,
+    "alt_km": 27.504294573744758,
+    "mach": 7.012556085126952,
+    "hdot": -2082.1186333215173,
+    "vx": 303.8043784924932,
+    "H": 6426.564613024692,
+    "a": 300.05694139043646,
+    "speed_term": 0.004782304407766932,
+    "density_term": 0.32398625995320984
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 8.834975665960314,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 8.989135635824638
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 290.83999999988384,
+    "alt_km": 25.930676926241258,
+    "mach": 6.224704698433422,
+    "hdot": -1093.3957686890549,
+    "vx": 1506.2324658100245,
+    "H": 6378.6561895048735,
+    "a": 299.01012460064203,
+    "speed_term": 0.0013866029618973305,
+    "density_term": 0.1714147519799036
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.915485459101319,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 8.073737028288575
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 316.35999999986063,
+    "alt_km": 26.15340617670957,
+    "mach": 6.331233710870002,
+    "hdot": -1215.0631619861224,
+    "vx": 1452.9346576718406,
+    "H": 6385.435744982609,
+    "a": 299.15854459321065,
+    "speed_term": 0.0019385787928130507,
+    "density_term": 0.1902866476952438
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 7.209831318362944,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 7.366937324169533
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 340.36999999994566,
+    "alt_km": 26.328035412305965,
+    "mach": 6.412813424727485,
+    "hdot": -1329.8756413406682,
+    "vx": 1383.7397201777953,
+    "H": 6390.7515245685545,
+    "a": 299.2748534816512,
+    "speed_term": 0.0024540751263909984,
+    "density_term": 0.20809377992996672
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.654959280379217,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.810171137798084
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 362.7699999999584,
+    "alt_km": 26.45110067180358,
+    "mach": 6.476034531660381,
+    "hdot": -1437.5654845977238,
+    "vx": 1300.6727158355366,
+    "H": 6394.497844833004,
+    "a": 299.35678807905754,
+    "speed_term": 0.0029245150415876044,
+    "density_term": 0.22481288124279078
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 6.211626613523379,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.3629279621134325
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 383.4199999999616,
+    "alt_km": 26.561552347202785,
+    "mach": 6.524639879016101,
+    "hdot": -1537.5327919390998,
+    "vx": 1205.337509916277,
+    "H": 6397.860304035455,
+    "a": 299.430303002915,
+    "speed_term": 0.0033713370048445803,
+    "density_term": 0.24031984427188882
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.854045036493346,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 6.00204464309225
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 402.21999999996353,
+    "alt_km": 26.635085823597386,
+    "mach": 6.562479582736842,
+    "hdot": -1629.347237666688,
+    "vx": 1098.970101192558,
+    "H": 6400.098930473498,
+    "a": 299.47923432887046,
+    "speed_term": 0.0037722147927295733,
+    "density_term": 0.2545815705924009
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.56473034318924,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.709766876448837
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 419.03999999996506,
+    "alt_km": 26.689429398842154,
+    "mach": 6.591679612439789,
+    "hdot": -1712.3373762021513,
+    "vx": 982.7505680266822,
+    "H": 6401.753377527367,
+    "a": 299.51539027221963,
+    "speed_term": 0.004134039299072837,
+    "density_term": 0.2674794349643519
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.33145644253301,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.472407541952727
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 433.74999999996606,
+    "alt_km": 26.751241149866022,
+    "mach": 6.613537553164533,
+    "hdot": -1785.7866547552346,
+    "vx": 857.8082835687104,
+    "H": 6403.635221213992,
+    "a": 299.55650889979836,
+    "speed_term": 0.004469892699431878,
+    "density_term": 0.2788707652864536
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.1454955592458305,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.284881585893936
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 446.26999999996707,
+    "alt_km": 26.771381429154427,
+    "mach": 6.630643487233097,
+    "hdot": -1849.2192863503526,
+    "vx": 725.2169046159755,
+    "H": 6404.248392335087,
+    "a": 299.5699052952366,
+    "speed_term": 0.004741143655180051,
+    "density_term": 0.28874883874953805
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.000604778536399,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.13664570336802
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 456.4699999999675,
+    "alt_km": 26.810856472902,
+    "mach": 6.642717816647147,
+    "hdot": -1901.8476975167703,
+    "vx": 586.1771964498703,
+    "H": 6405.450225556173,
+    "a": 299.5961603115569,
+    "speed_term": 0.004985083956948256,
+    "density_term": 0.29691085412370627
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.892314508334948,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.027727360741272
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 464.2999999999678,
+    "alt_km": 26.811767489825375,
+    "mach": 6.651968066954886,
+    "hdot": -1943.3045436878667,
+    "vx": 441.87128461409606,
+    "H": 6405.477959426631,
+    "a": 299.5967662017184,
+    "speed_term": 0.005158082540187779,
+    "density_term": 0.3033816611339673
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 400.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.8175359559449475,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 4.9516861720438765
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 469.66999999996824,
+    "alt_km": 26.8269784234697,
+    "mach": 6.657781118059916,
+    "hdot": -1972.9903558752749,
+    "vx": 293.6071208236771,
+    "H": 6405.941065521829,
+    "a": 299.60688233306496,
+    "speed_term": 0.005293087175845385,
+    "density_term": 0.30799383505014416
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 64,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 262.55999999990956,
+    "alt_km": 24.837979874172248,
+    "mach": 5.718724129437714,
+    "hdot": -968.7504194220026,
+    "vx": 1404.0037276111154,
+    "H": 6345.402690090426,
+    "a": 298.2807641598976,
+    "speed_term": 0.0008421055550580351,
+    "density_term": 0.15266965183074885
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 66,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 287.65999999988674,
+    "alt_km": 25.127379519657232,
+    "mach": 5.8475231685022315,
+    "hdot": -1089.5332717579454,
+    "vx": 1363.49163236132,
+    "H": 6354.2087696564895,
+    "a": 298.4741323303377,
+    "speed_term": 0.0015100912640718736,
+    "density_term": 0.17146639514912349
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 68,
+   "coast": null,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 311.3399999998652,
+    "alt_km": 25.344839148601515,
+    "mach": 5.945268990465381,
+    "hdot": -1203.6112291283675,
+    "vx": 1305.0926352340687,
+    "H": 6360.826309105552,
+    "a": 298.619338414088,
+    "speed_term": 0.0021181544361827667,
+    "density_term": 0.18922246428980344
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 70,
+   "coast": null,
+   "threshold": {
+    "dwell": 2.671916044479076,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "alt_lo"
+    ],
+    "law": 7.261732202330959
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 333.479999999936,
+    "alt_km": 25.50293117906153,
+    "mach": 6.020537349485446,
+    "hdot": -1310.6377434463054,
+    "vx": 1231.573735506624,
+    "H": 6365.637498821051,
+    "a": 298.7248519723896,
+    "speed_term": 0.002664021553006426,
+    "density_term": 0.205892613848816
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 72,
+   "coast": null,
+   "threshold": {
+    "dwell": 4.277360521963772,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 6.818818532141376
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 353.9499999999565,
+    "alt_km": 25.61859301165212,
+    "mach": 6.078807176394938,
+    "hdot": -1410.1109535911837,
+    "vx": 1144.8800157508028,
+    "H": 6369.15756196626,
+    "a": 298.80201991755735,
+    "speed_term": 0.0031512774865211993,
+    "density_term": 0.22139677655514933
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 74,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.155881808489596,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 6.446260229148606
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 372.60999999995965,
+    "alt_km": 25.717936198865996,
+    "mach": 6.123690866102814,
+    "hdot": -1501.4188805841527,
+    "vx": 1046.5605978924752,
+    "H": 6372.181079799384,
+    "a": 298.86828215410225,
+    "speed_term": 0.003606679953236088,
+    "density_term": 0.23562087482790461
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 76,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.666658554541414,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 6.137144418541953
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 389.33999999996195,
+    "alt_km": 25.796558303343133,
+    "mach": 6.15829583662956,
+    "hdot": -1583.9982116376486,
+    "vx": 937.8963543517356,
+    "H": 6374.574013606932,
+    "a": 298.92071148530863,
+    "speed_term": 0.00401990423416117,
+    "density_term": 0.24848691194995998
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 78,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.700047712168953,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_hi"
+    ],
+    "law": 5.875346253637997
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 404.0199999999636,
+    "alt_km": 25.85120683665946,
+    "mach": 6.184959229999367,
+    "hdot": -1657.2251505233519,
+    "vx": 820.0887012894539,
+    "H": 6376.237323030759,
+    "a": 298.95714780799455,
+    "speed_term": 0.004382028556702894,
+    "density_term": 0.25990644114476563
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 80,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.522159649400464,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.659479257802332
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 416.5199999999645,
+    "alt_km": 25.90640613207221,
+    "mach": 6.20485996043803,
+    "hdot": -1720.3784318423645,
+    "vx": 694.3506640580703,
+    "H": 6377.917423997356,
+    "a": 298.9939462045164,
+    "speed_term": 0.0047065424229949734,
+    "density_term": 0.26973984099720727
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 82,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.355218945533409,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.490860965010183
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 426.74999999996555,
+    "alt_km": 25.9398349790629,
+    "mach": 6.219803630253197,
+    "hdot": -1772.916526605125,
+    "vx": 561.8769457698695,
+    "H": 6378.934910602443,
+    "a": 299.0162289047987,
+    "speed_term": 0.004970327519071612,
+    "density_term": 0.27793300158281226
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 84,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.230853801237458,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.365441361773266
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 434.6199999999661,
+    "alt_km": 25.954509108515456,
+    "mach": 6.230718340929195,
+    "hdot": -1814.2735300602128,
+    "vx": 423.94305735231137,
+    "H": 6379.381554861459,
+    "a": 299.02600965595013,
+    "speed_term": 0.005171028308632199,
+    "density_term": 0.2843964598226032
+   }
+  },
+  {
+   "concept": "C",
+   "payload": 450.0,
+   "el": 86,
+   "coast": null,
+   "threshold": {
+    "dwell": 5.14513158124106,
+    "met": true,
+    "bounds": [
+     "q_lo",
+     "q_hi"
+    ],
+    "law": 5.2781748786451415
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 440.03999999996665,
+    "alt_km": 25.990057058309205,
+    "mach": 6.237421461282438,
+    "hdot": -1843.8747173657646,
+    "vx": 281.8980196250158,
+    "H": 6380.463558802033,
+    "a": 299.0497019272497,
+    "speed_term": 0.005336028465610447,
+    "density_term": 0.2889875790955794
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 66,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 6.807987451322518,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 56.396368065802996
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 97.42090000001141,
+    "alt_km": 25.096112320479936,
+    "mach": 5.841454978933231,
+    "hdot": 68.67049504067961,
+    "vx": 1742.0482586049861,
+    "H": 6353.257313562236,
+    "a": 298.4532474063658,
+    "speed_term": -0.006456324762834449,
+    "density_term": -0.010808706723414047
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 68,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 25.35036259548359,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 28.25826850777922
+   },
+   "objective": {
+    "dwell": 1.211262423302486,
+    "met": false,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 11.064041433433289
+   },
+   "objective_q30": {
+    "dwell": 1.211262423302486,
+    "met": false,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 14.989072595933916
+   },
+   "qmid": {
+    "t": 78.54090000000176,
+    "alt_km": 26.734099243558013,
+    "mach": 6.61783744669468,
+    "hdot": 417.95503606532736,
+    "vx": 1937.7793273299799,
+    "H": 6403.1133650913125,
+    "a": 299.54510634678365,
+    "speed_term": -0.007134140396876569,
+    "density_term": -0.06527372111572274
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 70,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 14.508615170561484,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 15.657674102734303
+   },
+   "objective": {
+    "dwell": 7.3274714495874775,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 7.888478043638809
+   },
+   "objective_q30": {
+    "dwell": 9.39628832442284,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 10.898961558677367
+   },
+   "qmid": {
+    "t": 71.90089999999836,
+    "alt_km": 27.342565088221804,
+    "mach": 6.9367803966071335,
+    "hdot": 662.1432847339997,
+    "vx": 1972.514317571446,
+    "H": 6421.639778314269,
+    "a": 299.9495463791812,
+    "speed_term": -0.007734746571489787,
+    "density_term": -0.10311124690768898
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 72,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 12.438738231588495,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 11.265386444922633
+   },
+   "objective": {
+    "dwell": 4.687218977710614,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 5.9503138010691154
+   },
+   "objective_q30": {
+    "dwell": 6.811132072093329,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.201890397726912
+   },
+   "qmid": {
+    "t": 68.04089999999638,
+    "alt_km": 27.66144981494546,
+    "mach": 7.09964190898535,
+    "hdot": 884.0413570632361,
+    "vx": 1939.0181652194326,
+    "H": 6431.350458072959,
+    "a": 300.16125689607077,
+    "speed_term": -0.008386470261694454,
+    "density_term": -0.13745812218233922
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 74,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 8.125636531452315,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 9.15721687176737
+   },
+   "objective": {
+    "dwell": 1.4535276042078635,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 4.973952076386503
+   },
+   "objective_q30": {
+    "dwell": 3.1511668091508085,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 6.698614492748072
+   },
+   "qmid": {
+    "t": 60.700899999994974,
+    "alt_km": 23.62286610029079,
+    "mach": 5.217292713520113,
+    "hdot": 816.8569930365071,
+    "vx": 1319.6089721162396,
+    "H": 6308.4369175865895,
+    "a": 297.4672976347316,
+    "speed_term": 0.096944791126339,
+    "density_term": -0.12948643280545175
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 76,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 5.107356615953286,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.163047499619417
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.09118298893284305,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 78,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 2.512222662721527,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 7.19855384285829
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 80,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 66,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.13089999999847,
+    "alt_km": 11.421167305204087,
+    "mach": 2.005960403756798,
+    "hdot": 103.20413520096061,
+    "vx": 582.8308655314202,
+    "H": 6364.423929510869,
+    "a": 295.0694935090715,
+    "speed_term": 0.15050288161248546,
+    "density_term": -0.016215785803082455
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 68,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 50.250899999998246,
+    "alt_km": 12.253468436928467,
+    "mach": 2.1417153510060576,
+    "hdot": 142.21661766062527,
+    "vx": 615.74457660621,
+    "H": 6366.087657921936,
+    "a": 295.0694935090715,
+    "speed_term": 0.1444114523112323,
+    "density_term": -0.02233972029644478
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 70,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 51.53089999999799,
+    "alt_km": 13.17976375523489,
+    "mach": 2.3041489775956294,
+    "hdot": 190.38518930323485,
+    "vx": 652.683560974076,
+    "H": 6367.939531647221,
+    "a": 295.0694935090715,
+    "speed_term": 0.13810636554118358,
+    "density_term": -0.029897455583091433
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 72,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 33.8604366444096,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "phase"
+    ],
+    "law": 62.93366946117841
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 90.2209000000086,
+    "alt_km": 26.375096427259034,
+    "mach": 6.4403190303179825,
+    "hdot": 238.94378095853025,
+    "vx": 1912.7605827829602,
+    "H": 6392.184140633477,
+    "a": 299.30618886577804,
+    "speed_term": -0.00650655457681548,
+    "density_term": -0.0373806160306969
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 74,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 17.827294089547507,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 19.418429489152114
+   },
+   "objective": {
+    "dwell": 8.529953100482714,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 9.48267183542964
+   },
+   "objective_q30": {
+    "dwell": 8.529953100482714,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 12.846703205138517
+   },
+   "qmid": {
+    "t": 78.86090000000279,
+    "alt_km": 27.249356206229887,
+    "mach": 6.881571581179846,
+    "hdot": 550.5439243975073,
+    "vx": 1988.9071547056542,
+    "H": 6418.801559398636,
+    "a": 299.88763191617187,
+    "speed_term": -0.007318488140326759,
+    "density_term": -0.08577051639669114
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 76,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 12.535130143672731,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 12.322524373674351
+   },
+   "objective": {
+    "dwell": 4.369441159291469,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 6.476439713931295
+   },
+   "objective_q30": {
+    "dwell": 6.677207139173163,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.943731829692576
+   },
+   "qmid": {
+    "t": 73.70090000000015,
+    "alt_km": 27.566121928002687,
+    "mach": 7.0523719742351005,
+    "hdot": 817.6032411396046,
+    "vx": 1952.097591399727,
+    "H": 6428.447434523312,
+    "a": 300.09798569749603,
+    "speed_term": -0.008198590487536673,
+    "density_term": -0.12718517954253636
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 78,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 7.043064852274284,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 9.426254049775416
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 2.0750951689797006,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 6.891297535061444
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 300.0,
+   "el": 80,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 3.480020579953731,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 7.818165084255751
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 66,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 42.66089999999856,
+    "alt_km": 10.869031228397972,
+    "mach": 1.922758997922903,
+    "hdot": 202.82244128179116,
+    "vx": 531.2158064716231,
+    "H": 7893.75645594868,
+    "a": 295.7305915209229,
+    "speed_term": 0.1415179833556477,
+    "density_term": -0.025694033305137705
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 68,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 10.008077020310154,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 33.18959423209512
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 84.04090000000457,
+    "alt_km": 25.577477598863656,
+    "mach": 6.06282834914368,
+    "hdot": 265.61141984989314,
+    "vx": 1791.8397203626994,
+    "H": 6367.906247940239,
+    "a": 298.7745908970438,
+    "speed_term": -0.006844955954319142,
+    "density_term": -0.041710950115794766
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 70,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 18.627864802665428,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "q_lo"
+    ],
+    "law": 20.34437546873377
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 74.40089999999964,
+    "alt_km": 26.43686988857761,
+    "mach": 6.474181928019413,
+    "hdot": 529.1127528061246,
+    "vx": 1864.4023184915497,
+    "H": 6394.064635409186,
+    "a": 299.3473147922768,
+    "speed_term": -0.0075721088998328785,
+    "density_term": -0.08275061060158712
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 72,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 14.288916858894126,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 13.323479011013816
+   },
+   "objective": {
+    "dwell": 0.21804260133076525,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "mach_lo"
+    ],
+    "law": 6.646757918564173
+   },
+   "objective_q30": {
+    "dwell": 0.21804260133076525,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "mach_lo"
+    ],
+    "law": 9.004732815614663
+   },
+   "qmid": {
+    "t": 69.50089999999713,
+    "alt_km": 26.83522431455087,
+    "mach": 6.671929039737822,
+    "hdot": 753.9320955514776,
+    "vx": 1851.3663052178836,
+    "H": 6406.192148272392,
+    "a": 299.61236615417926,
+    "speed_term": -0.00830682770928714,
+    "density_term": -0.11768802404011505
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 74,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 8.86896113441378,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 10.45838863478441
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 64.07089999999435,
+    "alt_km": 25.001448545780033,
+    "mach": 5.800755373481648,
+    "hdot": 838.0686496612985,
+    "vx": 1514.467645051496,
+    "H": 6350.376989176858,
+    "a": 298.3900065829207,
+    "speed_term": 0.09292378303562292,
+    "density_term": -0.13197147997506992
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 76,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 5.25816739382779,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.695743946812858
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 78,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 2.651584958773668,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 7.452288289896519
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 80,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 66,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.04089999999849,
+    "alt_km": 10.961859526426531,
+    "mach": 1.9355902134689909,
+    "hdot": 84.18322922663576,
+    "vx": 565.3890182227542,
+    "H": 7872.174970426854,
+    "a": 295.3217381978569,
+    "speed_term": 0.1493404543395141,
+    "density_term": -0.010693770088048624
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 68,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 50.14089999999827,
+    "alt_km": 11.750490953742526,
+    "mach": 2.0611717628771014,
+    "hdot": 119.50837636834525,
+    "vx": 596.3316995788568,
+    "H": 6365.082204996302,
+    "a": 295.0694935090715,
+    "speed_term": 0.14371466663721422,
+    "density_term": -0.018775621825360963
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 70,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 51.360899999998026,
+    "alt_km": 12.61492847299669,
+    "mach": 2.2042705121825112,
+    "hdot": 163.00166652075464,
+    "vx": 629.6566571787971,
+    "H": 6366.810266133544,
+    "a": 295.0694935090715,
+    "speed_term": 0.13784198330089362,
+    "density_term": -0.02560177855272304
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 72,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 52.80089999999774,
+    "alt_km": 13.608698583670892,
+    "mach": 2.38328645270953,
+    "hdot": 217.61090219956495,
+    "vx": 668.7190279710385,
+    "H": 6368.797160562989,
+    "a": 295.0694935090715,
+    "speed_term": 0.13155543341195236,
+    "density_term": -0.034168289036909535
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 74,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 25.684700307107903,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 30.852934203973298
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 83.04090000000492,
+    "alt_km": 26.226335509512573,
+    "mach": 6.370692793927529,
+    "hdot": 386.0540495717786,
+    "vx": 1866.6535624637986,
+    "H": 6387.6557124035835,
+    "a": 299.2071242304415,
+    "speed_term": -0.007004098048548995,
+    "density_term": -0.06043751682203798
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 76,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 15.702705724181513,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 15.374729409604342
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 75.70090000000117,
+    "alt_km": 26.710839122526348,
+    "mach": 6.611967656739255,
+    "hdot": 664.1571443291708,
+    "vx": 1865.7966924538957,
+    "H": 6402.405205945489,
+    "a": 299.5296332520389,
+    "speed_term": -0.007992205149798867,
+    "density_term": -0.10373556858169679
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 78,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 8.2274556748947,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 11.056408534896706
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 350.0,
+   "el": 80,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 3.766783481807906,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.723868587811607
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 66,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 42.73089999999855,
+    "alt_km": 10.498585512258112,
+    "mach": 1.867179353446731,
+    "hdot": 185.12921028308529,
+    "vx": 523.4448726085787,
+    "H": 7979.876314748439,
+    "a": 297.356704180077,
+    "speed_term": 0.13944687480899223,
+    "density_term": -0.023199508736862093
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 68,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 96.98090000001119,
+    "alt_km": 24.04917061924003,
+    "mach": 5.390963489857122,
+    "hdot": 54.76875356395721,
+    "vx": 1604.2408066627927,
+    "H": 6321.404097252681,
+    "a": 297.7529785868578,
+    "speed_term": -0.0062707425896450005,
+    "density_term": -0.008664017158428463
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 70,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 6.382488529144993,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 22.757169092624515
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 77.80090000000138,
+    "alt_km": 25.49978350343369,
+    "mach": 6.027416421465997,
+    "hdot": 397.07720444983045,
+    "vx": 1756.19619536695,
+    "H": 6365.541708200956,
+    "a": 298.7227515698225,
+    "speed_term": -0.007324048296761584,
+    "density_term": -0.06237916938604952
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 72,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 13.674907953747848,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 16.226422051679098
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 71.30089999999805,
+    "alt_km": 26.019038343470545,
+    "mach": 6.273771909816554,
+    "hdot": 630.1432571836317,
+    "vx": 1767.3105586371498,
+    "H": 6381.345720956107,
+    "a": 299.0690160132272,
+    "speed_term": -0.008171559394896727,
+    "density_term": -0.09874770694749609
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 74,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 10.010238192350485,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 12.083897898199234
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 67.52089999999612,
+    "alt_km": 26.26532570145093,
+    "mach": 6.395054742069397,
+    "hdot": 842.0937642217963,
+    "vx": 1718.3681241737563,
+    "H": 6388.8425742968075,
+    "a": 299.2330926596991,
+    "speed_term": -0.00904640187192129,
+    "density_term": -0.13180693598706836
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 76,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 5.61762647921428,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 9.781978132301179
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 56.920899999995726,
+    "alt_km": 20.071980255167,
+    "mach": 3.9598617172835424,
+    "hdot": 674.7020758922623,
+    "vx": 953.9766743918989,
+    "H": 6232.69341487779,
+    "a": 295.07548671538643,
+    "speed_term": 0.09866570469460297,
+    "density_term": -0.10825208797880391
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 78,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 2.5531563802070565,
+    "met": false,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 8.297046915728313
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 80,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 66,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.03089999999849,
+    "alt_km": 10.527914482542313,
+    "mach": 1.871519239238911,
+    "hdot": 66.07578359545592,
+    "vx": 552.3301283258719,
+    "H": 7973.058841421592,
+    "a": 297.22827881166484,
+    "speed_term": 0.14766817729820053,
+    "density_term": -0.008287381908205589
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 68,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 50.010899999998294,
+    "alt_km": 11.269112364346162,
+    "mach": 1.9841834548502948,
+    "hdot": 98.4396646497967,
+    "vx": 577.1369884740079,
+    "H": 6364.120002680847,
+    "a": 295.0694935090715,
+    "speed_term": 0.1432102252316025,
+    "density_term": -0.015467914591228572
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 70,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 51.210899999998055,
+    "alt_km": 12.082817138304003,
+    "mach": 2.11525095018699,
+    "hdot": 137.70783722869066,
+    "vx": 608.7649907655901,
+    "H": 6365.746516675788,
+    "a": 295.0694935090715,
+    "speed_term": 0.13755819668399008,
+    "density_term": -0.021632629710898715
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 72,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 52.59089999999778,
+    "alt_km": 13.002954935674556,
+    "mach": 2.274192136828645,
+    "hdot": 186.81600284766398,
+    "vx": 644.5159423516884,
+    "H": 6367.5860299537335,
+    "a": 295.0694935090715,
+    "speed_term": 0.1315642774476701,
+    "density_term": -0.029338591103263253
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 74,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 1.0979819078208664,
+    "met": false,
+    "bounds": [
+     "alt_lo",
+     "mach_lo"
+    ],
+    "law": 34.1176144976883
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 90.66090000000882,
+    "alt_km": 25.0327363143377,
+    "mach": 5.8152682895932575,
+    "hdot": 200.39483893186778,
+    "vx": 1723.7299969382623,
+    "H": 6351.328807483316,
+    "a": 298.4109102947286,
+    "speed_term": -0.006515814934298733,
+    "density_term": -0.0315516398231118
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 76,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 11.638163557923534,
+    "met": true,
+    "bounds": [
+     "q_hi",
+     "mach_lo"
+    ],
+    "law": 19.305046382441382
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 78.46090000000258,
+    "alt_km": 25.846199529567734,
+    "mach": 6.189603035294405,
+    "hdot": 513.587866816407,
+    "vx": 1777.7029197952445,
+    "H": 6376.084933434467,
+    "a": 298.9538094505418,
+    "speed_term": -0.00769003247948685,
+    "density_term": -0.08054909433895571
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 78,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 10.129022437689514,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 13.264793106511526
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 72.62089999999992,
+    "alt_km": 25.648547796810046,
+    "mach": 6.093395119610673,
+    "hdot": 753.4425169691315,
+    "vx": 1657.644291134158,
+    "H": 6370.069456663143,
+    "a": 298.82200162346425,
+    "speed_term": 0.09172823561936717,
+    "density_term": -0.11827854030398753
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 400.0,
+   "el": 80,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 4.369223676922928,
+    "met": true,
+    "bounds": [
+     "mach_lo",
+     "q_lo"
+    ],
+    "law": 9.992549394133816
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 66,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 42.900899999998515,
+    "alt_km": 9.878184156769887,
+    "mach": 1.7804374660742095,
+    "hdot": 153.09024136516518,
+    "vx": 511.83496753260425,
+    "H": 8124.082374981059,
+    "a": 300.06070688717426,
+    "speed_term": 0.1380945294622807,
+    "density_term": -0.018844004073201203
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 68,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 43.800899999998336,
+    "alt_km": 10.591775749043562,
+    "mach": 1.88174509413163,
+    "hdot": 189.96101443193908,
+    "vx": 525.5010504925143,
+    "H": 7958.212762479618,
+    "a": 296.94845577234156,
+    "speed_term": 0.1344119360443685,
+    "density_term": -0.02386980847352353
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 70,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 89.98090000000761,
+    "alt_km": 23.461940648694522,
+    "mach": 5.153056284351314,
+    "hdot": 123.64209836808227,
+    "vx": 1527.313106909797,
+    "H": 6303.542041074935,
+    "a": 297.3593748015803,
+    "speed_term": -0.007612135803809127,
+    "density_term": -0.019614701950492225
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 72,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 75.98090000000045,
+    "alt_km": 24.71002744977921,
+    "mach": 5.6744485717384565,
+    "hdot": 421.46823194322036,
+    "vx": 1638.7632008718306,
+    "H": 6341.509489376619,
+    "a": 298.1952246140597,
+    "speed_term": -0.008567417973748064,
+    "density_term": -0.06646181522700069
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 74,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.13530738554979393,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 70.20089999999749,
+    "alt_km": 25.201585925470106,
+    "mach": 5.894371594664018,
+    "hdot": 650.7610963887,
+    "vx": 1634.8504005854888,
+    "H": 6356.466892356557,
+    "a": 298.5236918272499,
+    "speed_term": -0.009467813058266529,
+    "density_term": -0.1023778000277511
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 76,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 65.08089999999487,
+    "alt_km": 24.078440368815325,
+    "mach": 5.403100296055452,
+    "hdot": 785.4347450887492,
+    "vx": 1404.149487625118,
+    "H": 6322.294709870734,
+    "a": 297.77258177270113,
+    "speed_term": 0.08986582945916517,
+    "density_term": -0.12423254231766243
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 78,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 80,
+   "coast": 24.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 66,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.000899999998495,
+    "alt_km": 9.766013692586682,
+    "mach": 1.7652244064709957,
+    "hdot": 31.13670123275989,
+    "vx": 529.6185154387939,
+    "H": 8150.152670733736,
+    "a": 300.54705787661925,
+    "speed_term": 0.14742353416173387,
+    "density_term": -0.0038203825732698498
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 68,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 49.860899999998324,
+    "alt_km": 10.441955546216107,
+    "mach": 1.8584289724778402,
+    "hdot": 59.286382328730696,
+    "vx": 549.8901193185509,
+    "H": 7993.04101806134,
+    "a": 297.60452137808323,
+    "speed_term": 0.14381749960395646,
+    "density_term": -0.007417249854562891
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 70,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 50.84089999999813,
+    "alt_km": 11.158243033477104,
+    "mach": 1.9660026524219743,
+    "hdot": 92.81241267455725,
+    "vx": 572.6346650172632,
+    "H": 6363.898402068237,
+    "a": 295.0694935090715,
+    "speed_term": 0.13977900834200543,
+    "density_term": -0.014584207165279956
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 72,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 52.08089999999788,
+    "alt_km": 11.955453456384129,
+    "mach": 2.0938615474144964,
+    "hdot": 133.79543747289907,
+    "vx": 603.1736530726369,
+    "H": 6365.491915704404,
+    "a": 295.0694935090715,
+    "speed_term": 0.13435616146274992,
+    "density_term": -0.021018868493542543
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 74,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 53.520899999997596,
+    "alt_km": 12.874364159997553,
+    "mach": 2.2512286638598584,
+    "hdot": 185.94094750009452,
+    "vx": 637.7139936522168,
+    "H": 6367.3289390295095,
+    "a": 295.0694935090715,
+    "speed_term": 0.1284565545540226,
+    "density_term": -0.029202346742342972
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 76,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 88.74090000000784,
+    "alt_km": 24.140729474537075,
+    "mach": 5.430481111350001,
+    "hdot": 212.2971196890654,
+    "vx": 1603.2803992595034,
+    "H": 6324.189369501538,
+    "a": 297.8142945206716,
+    "speed_term": -0.007675505423498886,
+    "density_term": -0.033569064315637075
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 78,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": {
+    "t": 77.42090000000205,
+    "alt_km": 24.973292580379173,
+    "mach": 5.790652857447255,
+    "hdot": 528.9807850725106,
+    "vx": 1644.7941482290114,
+    "H": 6349.5199844899735,
+    "a": 298.3711938370106,
+    "speed_term": -0.008975433816110621,
+    "density_term": -0.08331035832073234
+   }
+  },
+  {
+   "concept": "D",
+   "payload": 450.0,
+   "el": 80,
+   "coast": 30.0,
+   "threshold": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "objective_q30": {
+    "dwell": 0.0,
+    "met": false
+   },
+   "qmid": null
+  }
+ ],
+ "q_mid_kpa": 60.0,
+ "H_over_a_median_s": 21.36677630778462,
+ "H_over_a_range_s": [
+  21.113515013049565,
+  21.457737323129667
+ ],
+ "n_near": 138,
+ "H_qmid_km": [
+  6.23269341487779,
+  8.150152670733736
+ ],
+ "a_qmid": [
+  295.0694935090715,
+  300.54705787661925
+ ],
+ "threshold_q_bound": {
+  "n": 71,
+  "mean": 0.024225381984768313,
+  "rms": 0.031660860000233715,
+  "max_abs": 0.11470865165509324
+ },
+ "objective_q_bound": {
+  "n": 42,
+  "mean": 0.007698935400791214,
+  "rms": 0.014484192366601858,
+  "max_abs": 0.07656209893290204
+ },
+ "n_runs": 196,
+ "bounds_count": {
+  "threshold": {
+   "q_hi/mach_lo": 8,
+   "q_hi/q_lo": 5,
+   "t_min/q_lo": 11,
+   "t_min/mach_lo": 2,
+   "q_lo/q_hi": 66,
+   "alt_hi/q_hi": 14,
+   "mach_lo/alt_lo": 2,
+   "mach_lo/q_hi": 7,
+   "mach_lo/q_lo": 19,
+   "q_hi/phase": 1,
+   "alt_lo/mach_lo": 1
+  },
+  "objective": {
+   "t_min/mach_lo": 1,
+   "t_min/q_lo": 1,
+   "q_lo/q_hi": 41,
+   "mach_lo/q_hi": 2,
+   "q_hi/mach_lo": 2,
+   "q_hi/q_lo": 1,
+   "mach_lo/q_lo": 3,
+   "mach_lo/mach_lo": 1
+  }
+ },
+ "chart_classifier": {
+  "threshold": {
+   "n": 138,
+   "correct": 133,
+   "met": 126
+  },
+  "objective": {
+   "n": 138,
+   "correct": 135,
+   "met": 18
+  },
+  "objective_q30": {
+   "n": 138,
+   "correct": 135,
+   "met": 47
+  }
+ },
+ "cpu_s": 96.14317584037781
+}

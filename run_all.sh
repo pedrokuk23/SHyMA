@@ -39,6 +39,7 @@ python3 scripts/run_ignition_check.py         # Concept D: attitude error at S30
 python3 scripts/run_tipoff_check.py           # residual dispersion as an equivalent tip-off instead of k_w
 python3 scripts/run_stage_mass_sensitivity.py # stage masses scaled, Isp and t_b1 recalibrated on V01
 python3 scripts/run_light_mission.py         # objective window with lighter test vehicles (350/300 kg) vs 400 kg
+python3 scripts/run_window_law.py            # closed-form law of the window dwell and velocity chart (Fig. 4)
 python3 scripts/run_site_bias.py              # launch-site atmosphere (NRLMSISE-00) and the CLA/Esrange split
 python3 scripts/make_figures.py                # figures/*.pdf
 python3 scripts/fill_manuscript.py             # results/manuscript_values.json: every number printed in the article

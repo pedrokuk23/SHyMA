@@ -1,6 +1,6 @@
 {
  "name": "Monte Carlo, concept B: first 20 runs of the paper set",
- "paper_reference": "Table 6, Fig. S9",
+ "paper_reference": "Table 5, Fig. S9",
  "function": "montecarlo",
  "tab": "mc",
  "runtime": "about 1 min",

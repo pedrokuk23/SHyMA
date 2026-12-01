@@ -1,6 +1,6 @@
 {
  "name": "Monte Carlo, concept D: full 1000-run paper set",
- "paper_reference": "Table 6",
+ "paper_reference": "Table 5",
  "function": "montecarlo",
  "tab": "mc",
  "runtime": "20 to 60 min",

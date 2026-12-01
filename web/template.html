@@ -168,7 +168,7 @@ details summary{cursor:pointer;color:var(--ink2);margin:6px 0}
   </fieldset>
   <button class="primary" id="o_run" disabled>Optimize</button>
   <button class="secondary" id="o_load" disabled>Open in Nominal tab</button>
-  <button class="secondary" id="o_paper">Paper case (Table 5)</button>
+  <button class="secondary" id="o_paper">Paper case (Table S22)</button>
   <progress id="o_prog" value="0" max="1" style="display:none"></progress>
   <p class="note">Each trial takes about 0.5–1 s; a 2-D grid of 18 × 11 points takes 2–4 min. Trials use a 0.05 s step; the best point is then rerun at the paper's 0.01 s step.</p>
 </div>
@@ -192,7 +192,7 @@ details summary{cursor:pointer;color:var(--ink2);margin:6px 0}
   <label><span>Random seed</span><input id="m_seed" type="number" step="1"></label>
   <label><span>Residual wind (k<sub>w</sub> calibrated)</span><input id="m_wind" type="checkbox"></label>
   <label><span>Scale all 1σ by</span><input id="m_scale" type="number" step="0.5" min="0"></label>
-  <details><summary>1σ dispersions (Table 2)</summary><div id="m_sigma"></div></details>
+  <details><summary>1σ dispersions (Table S21)</summary><div id="m_sigma"></div></details>
   <button class="primary" id="m_run" disabled>Run</button>
   <button class="secondary" id="m_reset">Paper values</button>
   <button class="secondary" id="m_stop" disabled>Stop</button>
@@ -213,7 +213,7 @@ details summary{cursor:pointer;color:var(--ink2);margin:6px 0}
 <!-- ============================ VALIDATION ============================ -->
 <section id="val">
 <div class="card" style="margin-bottom:14px">
-  <h2>VSB-30 held-out validation (Sec. 5.2, Fig. 2, Table S19)</h2>
+  <h2>VSB-30 held-out validation (Sec. 5.2, Fig. S10, Table S19)</h2>
   <p class="note">The model, calibrated on flight V01, predicts the apogee and range of the ten VSB-30 flights from payload mass, site, elevation and azimuth. About 1–4 min.</p>
   <button class="primary" id="v_run" disabled>Run VSB-30 validation</button>
   <progress id="v_prog" value="0" max="1" style="display:none"></progress>
@@ -398,7 +398,7 @@ $("n_run").onclick = async () => {
 function renderNominal(c, r, secs){
   const s = r.summary, P = r.published || {};
   $("n_banner").innerHTML = r.is_paper_case
-    ? `<div class="banner ok">Paper inputs for concept ${c}: each value is compared with the published one (Table 4 and Sec. 6). Run time ${secs.toFixed(1)} s.</div>`
+    ? `<div class="banner ok">Paper inputs for concept ${c}: each value is compared with the published one (Table 3 and Sec. 6). Run time ${secs.toFixed(1)} s.</div>`
     : `<div class="banner info">Modified inputs: no published values to compare. Run time ${secs.toFixed(1)} s.</div>`;
   const st = (s.window_stations || {}).CLA || {};
   const hasWin = s.t_window !== null && s.t_window !== undefined, fh = s.flight_heating || {};
@@ -502,7 +502,7 @@ function renderOpt(c, r, secs){
   let pap = "";
   if (r.paper) { const pv = r.paper, mine = b[tgt], ref = tgt === "threshold" ? pv.threshold_s : pv.objective_s;
     const same = Math.abs(mine - ref) < 1e-6 && Object.entries(pv.x).every(([k, v]) => Math.abs(b.x[k] - v) < 1e-9);
-    pap = ` Paper settings (Table 5): ${Object.entries(pv.x).map(([k, v]) => k + " " + fmt(v, 2)).join(", ")}, ${fmt(ref, 2)} s — <span class="${same ? "match" : "mismatch"}">${same ? "✓ identical" : "different"}</span>.`; }
+    pap = ` Paper settings (Table S22): ${Object.entries(pv.x).map(([k, v]) => k + " " + fmt(v, 2)).join(", ")}, ${fmt(ref, 2)} s — <span class="${same ? "match" : "mismatch"}">${same ? "✓ identical" : "different"}</span>.`; }
   if (r.any_feasible) {
     $("o_banner").innerHTML = `<div class="banner ok">Solution found for concept ${c} (${goal}, ${tgt} window): ${r.n_eval} trials, ${secs.toFixed(0)} s.${pap}</div>`;
   } else {

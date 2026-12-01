@@ -1,6 +1,6 @@
 {
  "name": "Inverse design, concept A: longest threshold dwell at 400 kg",
- "paper_reference": "Table 5",
+ "paper_reference": "Table S22",
  "function": "optimize",
  "tab": "opt",
  "runtime": "2 to 4 min",

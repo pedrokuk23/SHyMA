@@ -553,6 +553,135 @@ def fig_mass_ceiling():
     save(fig, "fig_mass_ceiling.pdf")
 
 
+def fig_window_law():
+    """(a) Velocity chart at the middle of the objective q band; (b) closed-form law vs simulated dwell."""
+    d = load("window_law.json")
+    rows = d["rows"]
+    ha = d["H_over_a_median_s"]
+    mz_obj = ha * math.log(90.0 / 40.0) / 3.0          # vertical Mach for a 3 s objective dwell
+    MK = {"A": "o", "B": "s", "C": "^", "D": "D"}
+    fig, ax = plt.subplots(1, 2, figsize=(W2, 2.75), gridspec_kw={"width_ratios": [1.25, 1.0]})
+    a = ax[0]
+    th = [i * math.pi / 2 / 200 for i in range(201)]
+    # objective region: 6.75 <= M <= 8 and |Mz| <= mz_obj
+    import numpy as np
+    X, Y = np.meshgrid(np.linspace(0, 8.5, 400), np.linspace(0, 8.5, 400))
+    R = np.hypot(X, Y)
+    a.contourf(X, Y, ((R >= 6.75) & (R <= 8.0) & (Y <= mz_obj)).astype(float), levels=[0.5, 1.5],
+               colors=[WINCOL], alpha=0.30)
+    for m, ls in ((6.0, ":"), (6.75, "-"), (8.0, "-")):
+        a.plot([m * math.cos(t) for t in th], [m * math.sin(t) for t in th], color=INK2, lw=0.7, ls=ls)
+        a.text(m * math.cos(1.535) + 0.05, m + 0.04, "M = %g" % m, fontsize=6.5, color=INK2, va="bottom")
+    a.axhline(mz_obj, color=INK, lw=0.9, ls="--")
+    a.text(0.15, mz_obj - 0.42, r"$\tau_q = 3$ s", fontsize=6.5, color=INK)
+    for c in "ABCD":
+        pts = [x for x in rows if x["concept"] == c and x["qmid"] and 20.0 <= x["qmid"]["alt_km"] <= 38.0]
+        for met in (True, False):
+            p = [x for x in pts if x["objective"]["met"] == met]
+            if not p:
+                continue
+            xs = [x["qmid"]["vx"] / x["qmid"]["a"] for x in p]
+            ys = [abs(x["qmid"]["hdot"]) / x["qmid"]["a"] for x in p]
+            a.scatter(xs, ys, s=11, marker=MK[c], lw=0.7, edgecolors=CCOL[c],
+                      facecolors=CCOL[c] if met else "none", label=("Concept " + c) if met is False else None,
+                      zorder=3)
+    for c, pl, el, co, txt, dx, dy in (("D", 300.0, 74.0, 30.0, "D, 300 kg", 0.25, -0.75),
+                                       ("B", 350.0, 70.0, None, "B, 350 kg", 0.3, 0.45),
+                                       ("D", 400.0, 72.0, 24.0, "D, 400 kg", -2.2, -0.9)):
+        x = next((r for r in rows if r["concept"] == c and r["payload"] == pl and r["el"] == el
+                  and r["coast"] == co and r["qmid"]), None)
+        if x:
+            px, py = x["qmid"]["vx"] / x["qmid"]["a"], abs(x["qmid"]["hdot"]) / x["qmid"]["a"]
+            a.annotate(txt, (px, py), (px + dx, py + dy), fontsize=6.5, color=INK,
+                       arrowprops=dict(arrowstyle="-", color=INK2, lw=0.5))
+    a.set_xlim(0, 8.5)
+    a.set_ylim(0, 8.5)
+    a.set_aspect("equal")
+    a.set_xlabel(r"Horizontal Mach number $V_x/a$")
+    a.set_ylabel(r"Vertical Mach number $|\dot h|/a$")
+    a.set_title("(a) velocity at q = 60 kPa", loc="left")
+    a.legend(loc="upper right", handletextpad=0.2, borderaxespad=0.1, fontsize=6.5)
+    b = ax[1]
+    for name, mk, lab in (("threshold", "o", "threshold (20-90 kPa)"), ("objective", "s", "objective (40-90 kPa)")):
+        p = [x for x in rows if x[name].get("bounds") in (["q_lo", "q_hi"], ["q_hi", "q_lo"])]
+        b.scatter([x[name]["dwell"] for x in p], [x[name]["law"] for x in p], s=10, marker=mk, lw=0.7,
+                  facecolors="none", edgecolors=C1 if name == "threshold" else C2, label=lab)
+    top = 20.0
+    b.plot([0, top], [0, top], color=INK2, lw=0.7)
+    b.fill_between([0, top], [0, 0.95 * top], [0, 1.05 * top], color=WINCOL, alpha=0.2, lw=0)
+    b.set_xlim(0, top)
+    b.set_ylim(0, top)
+    b.set_aspect("equal")
+    b.set_xlabel("Simulated dwell (s)")
+    b.set_ylabel(r"$H\,\ln(q_{hi}/q_{lo})/|\dot h|$ (s)")
+    b.set_title(r"(b) closed form, $\pm$5 % band", loc="left")
+    b.legend(loc="upper left", fontsize=6.5, handletextpad=0.2)
+    fig.tight_layout(w_pad=1.2)
+    save(fig, "fig_window_law.pdf")
+
+
+def fig_graphical_abstract():
+    """Graphical abstract (Elsevier: 5.31 x 13.28 cm, read left to right)."""
+    import numpy as np
+    from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+    d = load("window_law.json")
+    lm = load("light_mission.json")["missions"]
+    mc = load("montecarlo.json")["with_wind"]
+    rows, ha = d["rows"], d["H_over_a_median_s"]
+    mz = ha * math.log(90.0 / 40.0) / 3.0
+    fig = plt.figure(figsize=(13.28 / 2.54 * 1.6, 5.31 / 2.54 * 1.6))
+    # left: requirement and method
+    a0 = fig.add_axes([0.0, 0.0, 0.30, 1.0]); a0.axis("off")
+    a0.text(0.04, 0.93, "Requirement: test window", fontsize=10.5, weight="bold", va="top")
+    a0.text(0.04, 0.80, "Mach 6\u20138, 23\u201335 km, 20\u201390 kPa, \u2265 3 s\n"
+            "objective: Mach \u2265 6.75, q \u2265 40 kPa", fontsize=9, va="top")
+    a0.text(0.04, 0.58, "SHyMA (open source)", fontsize=10.5, weight="bold", va="top")
+    a0.text(0.04, 0.45, "VSB-30 calibrated on flight data\n4 test concepts \u00d7 launch settings\n"
+            "Monte Carlo: P(useful test time\n  with telemetry link)", fontsize=9, va="top")
+    a0.text(0.04, 0.12, "Dwell in a q band:\n" + r"$\tau_q = H\,\ln(q_{hi}/q_{lo})\,/\,|\dot h|$",
+            fontsize=10, va="bottom")
+    # middle: velocity chart
+    a = fig.add_axes([0.40, 0.15, 0.25, 0.78])
+    X, Y = np.meshgrid(np.linspace(0, 8.5, 300), np.linspace(0, 8.5, 300))
+    R = np.hypot(X, Y)
+    a.contourf(X, Y, ((R >= 6.75) & (R <= 8.0) & (Y <= mz)).astype(float), levels=[0.5, 1.5],
+               colors=[WINCOL], alpha=0.35)
+    th = [i * math.pi / 2 / 100 for i in range(101)]
+    for m in (6.75, 8.0):
+        a.plot([m * math.cos(t) for t in th], [m * math.sin(t) for t in th], color=INK2, lw=0.7)
+    a.axhline(mz, color=INK, lw=0.8, ls="--")
+    for c, lab in (("B", "re-entry"), ("D", "delayed ignition")):
+        p = [x for x in rows if x["concept"] == c and x["qmid"] and 20 <= x["qmid"]["alt_km"] <= 38]
+        a.scatter([x["qmid"]["vx"] / x["qmid"]["a"] for x in p], [abs(x["qmid"]["hdot"]) / x["qmid"]["a"] for x in p],
+                  s=9, color=CCOL[c], lw=0, alpha=0.8, label=lab)
+    a.text(5.4, mz + 0.35, "too steep", fontsize=8, color=INK)
+    a.text(4.9, 0.25, "too slow", fontsize=8, color=INK, ha="right")
+    a.text(6.9, 3.2, "Mach 7\nwindow", fontsize=7, color=INK)
+    a.set_xlim(0, 8.5); a.set_ylim(0, 8.5); a.set_aspect("equal")
+    a.set_xlabel("horizontal Mach", fontsize=7.5); a.set_ylabel("vertical Mach", fontsize=7.5)
+    a.tick_params(labelsize=6.5)
+    a.legend(loc="upper right", fontsize=6.5, handletextpad=0.1, borderaxespad=0.1)
+    # right: decision
+    a2 = fig.add_axes([0.69, 0.0, 0.31, 1.0]); a2.axis("off")
+    a2.text(0.02, 0.93, "Decision, launch from Alc\u00e2ntara", fontsize=10.5, weight="bold", va="top")
+    t = ("400 kg: threshold window in all 4 concepts\n"
+         "  P = %.2f (re-entry, 84\u00b0) \u2192 1.00 at 85\u00b0\n"
+         "  P = %.2f (delayed ignition)\n\n"
+         "Mach 7 window: not at 400 kg\n"
+         "  300 kg delayed ignition: %.1f s,\n"
+         "  P = %.2f with the telemetry link\n"
+         "  re-entry: too steep, or beyond the link") % (
+        mc["B"]["p_use"], mc["D"]["p_use"], lm["D"]["nominal"]["objective_s"],
+        lm["D"]["montecarlo"]["p_objective_use_cla"])
+    a2.text(0.02, 0.78, t, fontsize=9, va="top", linespacing=1.35)
+    for x0 in (0.315, 0.665):
+        fig.patches.append(FancyArrowPatch((x0, 0.5), (x0 + 0.025, 0.5), transform=fig.transFigure,
+                                           arrowstyle="-|>", mutation_scale=12, color=INK2))
+    fig.savefig(os.path.join(FIG, "graphical_abstract.pdf"))
+    fig.savefig(os.path.join(FIG, "graphical_abstract.png"), dpi=300)
+    plt.close(fig)
+
+
 def _end_of_figures():
     pass
 
@@ -560,7 +689,7 @@ def _end_of_figures():
 if __name__ == "__main__":
     FAILED = []
     for f in (fig_vsb30, fig_hyshot, fig_nominal, fig_trade, fig_coverage, fig_mc,
-              fig_mc_convergence, fig_nesc, fig_wind, fig_concept_d, fig_robust, fig_mass_ceiling):
+              fig_mc_convergence, fig_nesc, fig_wind, fig_concept_d, fig_robust, fig_mass_ceiling, fig_window_law, fig_graphical_abstract):
         try:
             f()
             print(f.__name__, "ok")

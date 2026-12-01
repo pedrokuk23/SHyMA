@@ -1,6 +1,6 @@
 {
  "name": "VSB-30: ten flights, V01 calibration, nine held-out",
- "paper_reference": "Fig. 2, Table S19",
+ "paper_reference": "Fig. S10, Table S19",
  "function": "vsb30",
  "tab": "val",
  "runtime": "about 15 s",

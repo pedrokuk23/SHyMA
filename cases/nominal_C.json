@@ -1,6 +1,6 @@
 {
  "name": "Nominal concept C (400 kg, paper inputs)",
- "paper_reference": "Table 4, Sec. 6.2",
+ "paper_reference": "Table 3, Sec. 6.2",
  "function": "nominal",
  "tab": "nominal",
  "runtime": "about 5 s",

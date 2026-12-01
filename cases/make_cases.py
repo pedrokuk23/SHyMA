@@ -44,7 +44,7 @@ def main():
     for c in "ABCD":
         n = nom[c]
         write("nominal_%s" % c, {
-            "name": "Nominal concept %s (400 kg, paper inputs)" % c, "paper_reference": "Table 4, Sec. 6.2",
+            "name": "Nominal concept %s (400 kg, paper inputs)" % c, "paper_reference": "Table 3, Sec. 6.2",
             "function": "nominal", "tab": "nominal", "runtime": "about 5 s", "slow": False,
             "params": base(c, cs.NOMINAL[c]),
             "expect": [{"path": "summary." + k, "value": n[k], "tol": 1e-6}
@@ -59,20 +59,20 @@ def main():
         exp = [{"path": "best.threshold", "value": b["threshold_s"], "tol": 1e-6}]
         exp += [{"path": "best.x." + k, "value": v, "tol": 1e-9} for k, v in b["x"].items()]
         write("optimizer_%s" % c, {
-            "name": "Inverse design, concept %s: longest threshold dwell at 400 kg" % c, "paper_reference": "Table 5",
+            "name": "Inverse design, concept %s: longest threshold dwell at 400 kg" % c, "paper_reference": "Table S22",
             "function": "optimize", "tab": "opt", "runtime": "2 to 4 min", "slow": True, "params": p, "expect": exp})
     mcj = load("montecarlo")
     for c in "ABCD":
         p = {"concept": c, "n": 20, "seed": mc.SEED, "wind": True, "scale": 1.0,
              "sigma": dict(D.SIG)}
         write("montecarlo_%s_first20" % c, {
-            "name": "Monte Carlo, concept %s: first 20 runs of the paper set" % c, "paper_reference": "Table 6, Fig. S9",
+            "name": "Monte Carlo, concept %s: first 20 runs of the paper set" % c, "paper_reference": "Table 5, Fig. S9",
             "function": "montecarlo", "tab": "mc", "runtime": "about 1 min", "slow": False, "params": p,
             "expect": [{"path": "comparison.max_abs_diff_s", "value": 0.0, "tol": 1e-9}]})
         w = mcj["with_wind"][c]
         p = dict(p, n=mcj["N"])
         write("montecarlo_%s_full" % c, {
-            "name": "Monte Carlo, concept %s: full 1000-run paper set" % c, "paper_reference": "Table 6",
+            "name": "Monte Carlo, concept %s: full 1000-run paper set" % c, "paper_reference": "Table 5",
             "function": "montecarlo", "tab": "mc", "runtime": "20 to 60 min", "slow": True, "params": p,
             "expect": [{"path": "comparison.max_abs_diff_s", "value": 0.0, "tol": 1e-9},
                        {"path": "result.p_window", "value": w["p_window"], "tol": 1e-12},
@@ -80,7 +80,7 @@ def main():
                        {"path": "result.window_p50", "value": w["window_p50"], "tol": 1e-9}]})
     v = load("vsb30_validation")["stats_held_out"]
     write("vsb30_validation", {
-        "name": "VSB-30: ten flights, V01 calibration, nine held-out", "paper_reference": "Fig. 2, Table S19",
+        "name": "VSB-30: ten flights, V01 calibration, nine held-out", "paper_reference": "Fig. S10, Table S19",
         "function": "vsb30", "tab": "val", "runtime": "about 15 s", "slow": False, "params": None,
         "expect": [{"path": "summary.apogee_model_pct." + k, "value": v["apogee_model_pct"][k], "tol": 1e-6}
                    for k in ("mean", "rms", "max_abs")] +

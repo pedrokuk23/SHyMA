@@ -1278,3 +1278,16 @@ real	41m20.511s
 user	279m5.919s
 sys	0m6.356s
 EXIT=0
+
+# Added in version 2.5.2 (2026-12-01): scripts/run_light_mission.py, run separately on a second Linux machine (2 cores):
+python3 scripts/run_light_mission.py
+B {'concept': 'B', 'payload': 350.0, 'el': 70.5, 'coast': None} {'window_s': 6.222633535274383, 'objective_s': 3.3597221102890558, 'impact_range_km': 493.76451873313175, 'window_mach_max': 6.824939257562949} {'p_window': 1.0, 'p_objective': 0.542, 'p_use_cla': 0.0, 'objective_p05': 0.0, 'objective_p50': 3.114755540916917}
+C {'concept': 'C', 'payload': 350.0, 'el': 69.5, 'coast': None} {'window_s': 6.353937980659111, 'objective_s': 3.413718674842869, 'impact_range_km': 498.9378445114261, 'window_mach_max': 6.860516920330916} {'p_window': 1.0, 'p_objective': 0.56, 'p_use_cla': 0.0, 'objective_p05': 0.0, 'objective_p50': 3.1855503577928346}
+D {'concept': 'D', 'payload': 300.0, 'el': 74, 'coast': 30} {'window_s': 17.827294089547507, 'objective_s': 8.529953100482714, 'impact_range_km': 347.953328792261, 'window_mach_max': 7.038484371941851} {'p_window': 0.995, 'p_objective': 0.732, 'p_use_cla': 0.995, 'objective_p05': 0.0, 'objective_p50': 6.235522290765793}
+B400 {'concept': 'B', 'payload': 400.0, 'el': 84.0, 'coast': None} {'window_s': 4.957512046838019, 'objective_s': 0.0, 'impact_range_km': 186.6035864322074, 'window_mach_max': 6.652108104175225} {'p_window': 1.0, 'p_objective': 0.0, 'p_use_cla': 0.885, 'objective_p05': 0.0, 'objective_p50': 0.0}
+D400 {'concept': 'D', 'payload': 400.0, 'el': 72.5, 'coast': 24.0} {'window_s': 14.919640015503404, 'objective_s': 0.0, 'impact_range_km': 344.3215651121145, 'window_mach_max': 6.42118370830842} {'p_window': 0.95, 'p_objective': 0.0, 'p_use_cla': 0.95, 'objective_p05': 0.0, 'objective_p50': 0.0}
+done 1630 s
+
+real	27m10.077s
+user	52m50.962s
+sys	0m0.645s

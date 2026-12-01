@@ -1105,6 +1105,50 @@ def main():
         K[Q + "_FAC"] = f(e["sigma_major_km"] / nw["ellipse"]["sigma_major_km"])
         K["M2%s_P" % P] = f(x2["p_window"], 3)
 
+    # light missions that meet the objective window (scripts/run_light_mission.py)
+    lm_path = os.path.join(ROOT, "results", "light_mission.json")
+    if os.path.exists(lm_path):
+        lm = json.load(open(lm_path))
+        K["LM_N"] = "%d" % lm["N"]
+        for P, r in lm["missions"].items():
+            st, no, mo = r["setting"], r["nominal"], r["montecarlo"]
+            Q = "LM_" + P + "_"
+            K[Q + "PL"] = "%.0f" % st["payload"]
+            K[Q + "EL"] = "%g\\textdegree" % st["el"]
+            K[Q + "SET"] = ("%g\\textdegree, %.0f~s" % (st["el"], st["coast"])) if st["coast"] is not None else "%g\\textdegree" % st["el"]
+            K[Q + "COAST"] = "%.0f" % st["coast"] if st["coast"] is not None else "n/a"
+            K[Q + "THR"] = f(no["window_s"], 2)
+            K[Q + "OBJ"] = f(no["objective_s"], 2)
+            K[Q + "OBJ1"] = f(no["objective_s"], 1)
+            K[Q + "MMAX"] = f(no["window_mach_max"], 2)
+            if no["objective_alt_km"] is None:      # objective window not met (400 kg references)
+                for x in ("OALT", "OMACH", "OQ", "ODR", "OEL"):
+                    K[Q + x] = "--"
+            else:
+                K[Q + "OALT"] = "%s$\\to$%s" % (f(no["objective_alt_km"][0], 1), f(no["objective_alt_km"][1], 1))
+                K[Q + "OMACH"] = "%s$\\to$%s" % (f(no["objective_mach"][0], 2), f(no["objective_mach"][1], 2))
+                K[Q + "OQ"] = "%.0f$\\to$%.0f" % tuple(no["objective_q_kpa"])
+                K[Q + "ODR"] = "%.0f--%.0f" % tuple(sorted(no["objective_downrange_km"]))
+                K[Q + "ODR1"] = "%d" % (10 * round(sum(no["objective_downrange_km"]) / 20.0))
+                e0, e1 = no["objective_cla_el_deg"]
+                K[Q + "OEL"] = "%s--%s\\textdegree" % (f(e0, 1), f(e1, 1))
+            K[Q + "UCLA"] = f(no["tau_use_objective_CLA"], 2)
+            K[Q + "TW"] = "%.0f" % no["T_le_window_K"]
+            K[Q + "R"] = "%.0f" % no["impact_range_km"]
+            K[Q + "PTHR"] = f(mo["p_window"], 3)
+            K[Q + "POBJ"] = "%s [%s, %s]" % (f(mo["p_objective"], 3), f(mo["p_objective_ci95"][0], 3), f(mo["p_objective_ci95"][1], 3))
+            K[Q + "POBJ1"] = f(mo["p_objective"], 2)
+            K[Q + "POBJV"] = f(mo["p_objective"], 3)
+            # interval bounds rounded outward to two decimals (lower down, upper up)
+            K[Q + "POCI"] = "[%.2f, %.2f]" % (math.floor(mo["p_objective_ci95"][0] * 100 + 1e-9) / 100.0,
+                                              math.ceil(mo["p_objective_ci95"][1] * 100 - 1e-9) / 100.0)
+            K[Q + "POCLA"] = f(mo["p_objective_use_cla"], 3)
+            K[Q + "POCLA2"] = f(mo["p_objective_use_cla"], 2)
+            K[Q + "O05"] = f(mo["objective_p05"], 2)
+            K[Q + "O50"] = f(mo["objective_p50"], 2)
+            K[Q + "RM"] = "%.0f" % mo["range_mean"]
+            K[Q + "R3"] = "%.0f" % mo["ellipse"]["r3sig_gauss_km"]
+
     K = {k: (v + "{}" if isinstance(v, str) and v.endswith("\\textdegree") else v) for k, v in K.items()}
     left = []
     for pdir in ("paper_acta",):          # Acta Astronautica version (the earlier IEEE Access version in paper/ is frozen)

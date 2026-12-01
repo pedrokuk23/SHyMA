@@ -1,0 +1,538 @@
+{
+ "N": 1000,
+ "seed": 20261006,
+ "k_wind": 0.9105169227554479,
+ "missions": {
+  "B": {
+   "setting": {
+    "concept": "B",
+    "payload": 350.0,
+    "el": 70.5,
+    "coast": null
+   },
+   "nominal": {
+    "window_s": 6.222633535274383,
+    "objective_s": 3.3597221102890558,
+    "steady_s": 1.682559758718412,
+    "apogee_km": 163.8754362110002,
+    "impact_range_km": 493.76451873313175,
+    "mach_max": 6.829776335837981,
+    "q_max_ascent_kpa": 147.33891397468295,
+    "qalpha_max_kpa_deg": 34.299365296747766,
+    "window_alt_km": [
+     34.09171570328506,
+     24.48088523544493
+    ],
+    "window_mach": [
+     6.606209286770829,
+     6.824966273686049
+    ],
+    "window_q_kpa": [
+     19.99999999999999,
+     90.00000000000057
+    ],
+    "window_q_mean_kpa": 46.67275086462056,
+    "window_downrange_km": [
+     465.9616564515745,
+     474.1911593877686
+    ],
+    "window_stations": {
+     "CLA": {
+      "el_min": 0.8232157650850874,
+      "el_max": 2.082895367262121,
+      "margin_min_db": 8.582226772030253
+     },
+     "CLBI": {
+      "el_min": -3.189035636353856,
+      "el_max": -2.6493764205582617,
+      "margin_min_db": 1.9683552756583538
+     }
+    },
+    "T_le_window_K": 1828.3648489843445,
+    "qdot_le_window_MW": 4.83219601365109,
+    "burnout_mach": 6.798107422993019,
+    "window_mach_max": 6.824939257562949,
+    "objective_alt_km": [
+     29.66778312488645,
+     24.485209418883546
+    ],
+    "objective_mach": [
+     6.753428711410015,
+     6.824939257562949
+    ],
+    "objective_q_kpa": [
+     40.16296190568578,
+     89.93948885164251
+    ],
+    "objective_downrange_km": [
+     469.784138812734,
+     474.1875183863234
+    ],
+    "objective_cla_el_deg": [
+     0.8292592411397668,
+     1.5059410712586265
+    ],
+    "tau_use_threshold_CLA": 0.0,
+    "tau_use_objective_CLA": 0.0,
+    "tau_use_threshold_CLBI": 0.0,
+    "tau_use_objective_CLBI": 0.0,
+    "tau_objective_onboard": 3.3597221102890558
+   },
+   "montecarlo": {
+    "n": 1000,
+    "p_window": 1.0,
+    "p_window_ci95": [
+     0.9963179161031344,
+     1.0
+    ],
+    "p_objective": 0.542,
+    "p_objective_ci95": [
+     0.5105344535729366,
+     0.5732176059285063
+    ],
+    "p_use_cla": 0.0,
+    "p_use_cla_ci95": [
+     0.0,
+     0.003682083896865671
+    ],
+    "p_objective_use_cla": 0.0,
+    "objective_p05": 0.0,
+    "objective_p50": 3.114755540916917,
+    "objective_p95": 3.395977655187906,
+    "range_mean": 493.3546709748567,
+    "ellipse": {
+     "sigma_major_km": 15.571480370500714,
+     "sigma_minor_km": 13.007940204051886,
+     "angle_from_east_deg": 43.741545685896355,
+     "r99_km": 41.997180878486034,
+     "r3sig_empirical_km": 41.359901857853366,
+     "r3sig_gauss_km": 43.59843833584738,
+     "r_max_km": 48.34348597774523,
+     "mean_xy": [
+      -4.730239169109529e-13,
+      5.1501580777824075e-15
+     ]
+    }
+   }
+  },
+  "C": {
+   "setting": {
+    "concept": "C",
+    "payload": 350.0,
+    "el": 69.5,
+    "coast": null
+   },
+   "nominal": {
+    "window_s": 6.353937980659111,
+    "objective_s": 3.413718674842869,
+    "steady_s": 1.7162315001493198,
+    "apogee_km": 154.98621595540735,
+    "impact_range_km": 498.9378445114261,
+    "mach_max": 6.9032992978969245,
+    "q_max_ascent_kpa": 148.2259039945454,
+    "qalpha_max_kpa_deg": 36.03228780881608,
+    "window_alt_km": [
+     34.07116754444831,
+     24.549528657330743
+    ],
+    "window_mach": [
+     6.59640420009658,
+     6.860985724401241
+    ],
+    "window_q_kpa": [
+     20.000000000000117,
+     89.99999999999945
+    ],
+    "window_q_mean_kpa": 46.40976213009575,
+    "window_downrange_km": [
+     469.0588182088107,
+     477.81047357896284
+    ],
+    "window_stations": {
+     "CLA": {
+      "el_min": 0.7959959760675066,
+      "el_max": 2.040081554327414,
+      "margin_min_db": 8.51658654023285
+     },
+     "CLBI": {
+      "el_min": -3.181990791345565,
+      "el_max": -2.647791034694118,
+      "margin_min_db": 1.971506815036463
+     }
+    },
+    "T_le_window_K": 1840.817994441286,
+    "qdot_le_window_MW": 4.875166530368482,
+    "burnout_mach": 6.799077689284356,
+    "window_mach_max": 6.860516920330916,
+    "objective_alt_km": [
+     29.67740197998751,
+     24.57865321213752
+    ],
+    "objective_mach": [
+     6.756063458030553,
+     6.860516920330916
+    ],
+    "objective_q_kpa": [
+     40.136492897292584,
+     89.58674277912291
+    ],
+    "objective_downrange_km": [
+     473.1359467297166,
+     477.7841712944053
+    ],
+    "objective_cla_el_deg": [
+     0.8019939936743676,
+     1.4664470171930006
+    ],
+    "tau_use_threshold_CLA": 0.0,
+    "tau_use_objective_CLA": 0.0,
+    "tau_use_threshold_CLBI": 0.0,
+    "tau_use_objective_CLBI": 0.0,
+    "tau_objective_onboard": 3.413718674842869
+   },
+   "montecarlo": {
+    "n": 1000,
+    "p_window": 1.0,
+    "p_window_ci95": [
+     0.9963179161031344,
+     1.0
+    ],
+    "p_objective": 0.56,
+    "p_objective_ci95": [
+     0.5285954324777438,
+     0.5910503396496163
+    ],
+    "p_use_cla": 0.0,
+    "p_use_cla_ci95": [
+     0.0,
+     0.003682083896865671
+    ],
+    "p_objective_use_cla": 0.0,
+    "objective_p05": 0.0,
+    "objective_p50": 3.1855503577928346,
+    "objective_p95": 3.452253847513609,
+    "range_mean": 498.47945525701783,
+    "ellipse": {
+     "sigma_major_km": 16.272519816361612,
+     "sigma_minor_km": 12.545461920704804,
+     "angle_from_east_deg": 45.063374922063005,
+     "r99_km": 43.850136468825376,
+     "r3sig_empirical_km": 43.419944193512436,
+     "r3sig_gauss_km": 44.55544313122216,
+     "r_max_km": 52.19426348109639,
+     "mean_xy": [
+      1.1465550037170756e-13,
+      4.774700600174153e-16
+     ]
+    }
+   }
+  },
+  "D": {
+   "setting": {
+    "concept": "D",
+    "payload": 300.0,
+    "el": 74,
+    "coast": 30
+   },
+   "nominal": {
+    "window_s": 17.827294089547507,
+    "objective_s": 8.529953100482714,
+    "steady_s": 4.600820622556867,
+    "apogee_km": 43.60521511229407,
+    "impact_range_km": 347.953328792261,
+    "mach_max": 7.098336081007388,
+    "q_max_ascent_kpa": 150.96289056356503,
+    "qalpha_max_kpa_deg": 27.84863895291215,
+    "window_alt_km": [
+     24.884128482787805,
+     33.87323607218979
+    ],
+    "window_mach": [
+     7.039110101356229,
+     6.5026503787570595
+    ],
+    "window_q_kpa": [
+     89.99999999999994,
+     20.000000000000004
+    ],
+    "window_q_mean_kpa": 44.35974880742541,
+    "window_downrange_km": [
+     40.267665061613556,
+     75.39456803088925
+    ],
+    "window_stations": {
+     "CLA": {
+      "el_min": 23.84286981328851,
+      "el_max": 31.509747493056736,
+      "margin_min_db": 23.762433787752855
+     },
+     "CLBI": {
+      "el_min": -3.553880278322983,
+      "el_max": -3.009074635570874,
+      "margin_min_db": 1.4045305126869039
+     }
+    },
+    "T_le_window_K": 1903.6988377141843,
+    "qdot_le_window_MW": 5.146609225006454,
+    "burnout_mach": 7.098336081007388,
+    "window_mach_max": 7.038484371941851,
+    "objective_alt_km": [
+     24.892706789960155,
+     29.564623365411535
+    ],
+    "objective_mach": [
+     7.038484371941851,
+     6.750415006337981
+    ],
+    "objective_q_kpa": [
+     89.86587772141925,
+     40.751536379894056
+    ],
+    "objective_downrange_km": [
+     40.296732408631186,
+     57.19360652666124
+    ],
+    "objective_cla_el_deg": [
+     27.103978280997666,
+     31.561366779683
+    ],
+    "tau_use_threshold_CLA": 17.827294089547507,
+    "tau_use_objective_CLA": 8.529953100482714,
+    "tau_use_threshold_CLBI": 0.0,
+    "tau_use_objective_CLBI": 0.0,
+    "tau_objective_onboard": 8.529953100482714
+   },
+   "montecarlo": {
+    "n": 1000,
+    "p_window": 0.995,
+    "p_window_ci95": [
+     0.9883705294401879,
+     0.9983745804824372
+    ],
+    "p_objective": 0.732,
+    "p_objective_ci95": [
+     0.7033914079662591,
+     0.7592354937182122
+    ],
+    "p_use_cla": 0.995,
+    "p_use_cla_ci95": [
+     0.9883705294401879,
+     0.9983745804824372
+    ],
+    "p_objective_use_cla": 0.732,
+    "objective_p05": 0.0,
+    "objective_p50": 6.235522290765793,
+    "objective_p95": 9.02662785255164,
+    "range_mean": 344.5363673188508,
+    "ellipse": {
+     "sigma_major_km": 55.96608862504182,
+     "sigma_minor_km": 10.95561652439295,
+     "angle_from_east_deg": 46.33112668386642,
+     "r99_km": 133.72231469167053,
+     "r3sig_empirical_km": 128.55795042887132,
+     "r3sig_gauss_km": 142.83227907226316,
+     "r_max_km": 181.61061854781113,
+     "mean_xy": [
+      -5.140766221999743e-13,
+      3.148488414428385e-16
+     ]
+    }
+   }
+  },
+  "B400": {
+   "setting": {
+    "concept": "B",
+    "payload": 400.0,
+    "el": 84.0,
+    "coast": null
+   },
+   "nominal": {
+    "window_s": 4.957512046838019,
+    "objective_s": 0.0,
+    "steady_s": 1.3396814091227043,
+    "apogee_km": 232.23534066417534,
+    "impact_range_km": 186.6035864322074,
+    "mach_max": 6.668950316564432,
+    "q_max_ascent_kpa": 133.7433321698962,
+    "qalpha_max_kpa_deg": 10.709603661324401,
+    "window_alt_km": [
+     33.69879387576305,
+     24.146841125460064
+    ],
+    "window_mach": [
+     6.420924085874913,
+     6.652207828874507
+    ],
+    "window_q_kpa": [
+     20.000000000000043,
+     90.0000000000001
+    ],
+    "window_q_mean_kpa": 46.63583787467489,
+    "window_downrange_km": [
+     179.13104787058458,
+     181.30943703481228
+    ],
+    "window_stations": {
+     "CLA": {
+      "el_min": 6.772273439457456,
+      "el_max": 9.836838604630456,
+      "margin_min_db": 16.86897429338063
+     },
+     "CLBI": {
+      "el_min": -3.402998668056445,
+      "el_max": -2.889576661497066,
+      "margin_min_db": 1.6670930999203222
+     }
+    },
+    "T_le_window_K": 1767.0098315141126,
+    "qdot_le_window_MW": 4.582055787977355,
+    "burnout_mach": 6.272627922511566,
+    "window_mach_max": 6.652108104175225,
+    "objective_alt_km": null,
+    "objective_mach": null,
+    "objective_q_kpa": null,
+    "objective_downrange_km": null,
+    "objective_cla_el_deg": null,
+    "tau_use_threshold_CLA": 4.957512046838019,
+    "tau_use_objective_CLA": 0.0,
+    "tau_use_threshold_CLBI": 0.0,
+    "tau_use_objective_CLBI": 0.0,
+    "tau_objective_onboard": 0.0
+   },
+   "montecarlo": {
+    "n": 1000,
+    "p_window": 1.0,
+    "p_window_ci95": [
+     0.9963179161031344,
+     1.0
+    ],
+    "p_objective": 0.0,
+    "p_objective_ci95": [
+     0.0,
+     0.003682083896865671
+    ],
+    "p_use_cla": 0.885,
+    "p_use_cla_ci95": [
+     0.8635844321371672,
+     0.9041166200267362
+    ],
+    "p_objective_use_cla": 0.0,
+    "objective_p05": 0.0,
+    "objective_p50": 0.0,
+    "objective_p95": 2.517762779655379,
+    "range_mean": 187.35193388171325,
+    "ellipse": {
+     "sigma_major_km": 16.83418752085936,
+     "sigma_minor_km": 15.844704024472843,
+     "angle_from_east_deg": 15.287715260900615,
+     "r99_km": 49.49840414883769,
+     "r3sig_empirical_km": 47.76180736784682,
+     "r3sig_gauss_km": 49.20535770384876,
+     "r_max_km": 58.20200675702346,
+     "mean_xy": [
+      -3.168778650933235e-14,
+      3.986276586598336e-15
+     ]
+    }
+   }
+  },
+  "D400": {
+   "setting": {
+    "concept": "D",
+    "payload": 400.0,
+    "el": 72.5,
+    "coast": 24.0
+   },
+   "nominal": {
+    "window_s": 14.919640015503404,
+    "objective_s": 0.0,
+    "steady_s": 3.648840135101395,
+    "apogee_km": 51.11080983608961,
+    "impact_range_km": 344.3215651121145,
+    "mach_max": 6.42118370830842,
+    "q_max_ascent_kpa": 139.59938415975202,
+    "qalpha_max_kpa_deg": 31.207828162661155,
+    "window_alt_km": [
+     23.062468878572144,
+     32.768038423577245
+    ],
+    "window_mach": [
+     5.999999999999998,
+     6.000063604094033
+    ],
+    "window_q_kpa": [
+     86.52613371525943,
+     20.005454792767274
+    ],
+    "window_q_mean_kpa": 47.613288098499794,
+    "window_downrange_km": [
+     31.051816016139348,
+     57.04573958897563
+    ],
+    "window_stations": {
+     "CLA": {
+      "el_min": 29.605051577429176,
+      "el_max": 36.436557477676715,
+      "margin_min_db": 25.74693214431693
+     },
+     "CLBI": {
+      "el_min": -3.6679354608060426,
+      "el_max": -3.1048462643765964,
+      "margin_min_db": 1.3798059513428313
+     }
+    },
+    "T_le_window_K": 1683.24143868704,
+    "qdot_le_window_MW": 4.118375011402773,
+    "burnout_mach": 6.421183708308251,
+    "window_mach_max": 6.42118370830842,
+    "objective_alt_km": null,
+    "objective_mach": null,
+    "objective_q_kpa": null,
+    "objective_downrange_km": null,
+    "objective_cla_el_deg": null,
+    "tau_use_threshold_CLA": 14.919640015503404,
+    "tau_use_objective_CLA": 0.0,
+    "tau_use_threshold_CLBI": 0.0,
+    "tau_use_objective_CLBI": 0.0,
+    "tau_objective_onboard": 0.0
+   },
+   "montecarlo": {
+    "n": 1000,
+    "p_window": 0.95,
+    "p_window_ci95": [
+     0.9346095120845064,
+     0.9626646023953382
+    ],
+    "p_objective": 0.0,
+    "p_objective_ci95": [
+     0.0,
+     0.003682083896865671
+    ],
+    "p_use_cla": 0.95,
+    "p_use_cla_ci95": [
+     0.9346095120845064,
+     0.9626646023953382
+    ],
+    "p_objective_use_cla": 0.0,
+    "objective_p05": 0.0,
+    "objective_p50": 0.0,
+    "objective_p95": 0.0,
+    "range_mean": 341.36576143180105,
+    "ellipse": {
+     "sigma_major_km": 34.899463978543345,
+     "sigma_minor_km": 9.942494966722004,
+     "angle_from_east_deg": 46.41037020348177,
+     "r99_km": 87.28669616738851,
+     "r3sig_empirical_km": 83.29968470681416,
+     "r3sig_gauss_km": 89.4234695086441,
+     "r_max_km": 130.1763692048244,
+     "mean_xy": [
+      1.2592608900074965e-13,
+      9.189732308456654e-16
+     ]
+    }
+   }
+  }
+ },
+ "cpu_s": 1629.9198756217957
+}
